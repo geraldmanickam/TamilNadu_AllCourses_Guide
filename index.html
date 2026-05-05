@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>TN All Courses Guide 2026 — Arts, Science, Commerce, Law, Agriculture & More</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --b900:#0c1f4a;--b800:#1a3a6e;--b700:#1e4d9a;--b600:#2563eb;--b500:#3b82f6;
+  --b400:#60a5fa;--b300:#93c5fd;--b200:#bfdbfe;--b100:#dbeafe;--b50:#eff6ff;--b20:#f5f9ff;
+  --white:#fff;--g50:#f8fafc;--g100:#f1f5f9;--g200:#e2e8f0;--g300:#cbd5e1;
+  --g400:#94a3b8;--g500:#64748b;--g600:#475569;--g700:#334155;--g800:#1e293b;
+  --green:#16a34a;--glt:#dcfce7;--gdk:#14532d;
+  --amber:#d97706;--alt:#fef3c7;--adk:#78350f;
+  --red:#dc2626;--rlt:#fee2e2;--teal:#0d9488;--tlt:#ccfbf1;
+  --purple:#7c3aed;--plt:#ede9fe;--orange:#ea580c;--olt:#ffedd5;
+  --fh:"Plus Jakarta Sans",sans-serif;--fb:"Inter",sans-serif;
+  --r:10px;--rl:16px;--rxl:20px;
+  --sh:0 1px 4px rgba(37,99,235,.07);--shm:0 4px 20px rgba(37,99,235,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--fb);background:var(--g50);color:var(--g800);line-height:1.65;font-size:15px}
+#disc{background:#1e293b;border-bottom:2px solid #f59e0b;padding:9px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:300;position:relative}
+#disc .msg{display:flex;align-items:flex-start;gap:8px;flex:1;min-width:240px}
+#disc .msg div{font-size:11px;color:#fde68a;line-height:1.55}
+.hero{background:linear-gradient(90deg,var(--b900),var(--b800) 55%,var(--b700));position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.04) 1px,transparent 0);background-size:22px 22px}
+.hero-inner{position:relative;z-index:1;display:flex;align-items:stretch;flex-wrap:wrap}
+.hero-left{flex:1;min-width:200px;padding:14px 20px 14px 24px;display:flex;flex-direction:column;justify-content:center;gap:4px;border-right:1px solid rgba(255,255,255,.07)}
+.badge-row{display:flex;align-items:center;gap:5px;color:rgba(255,255,255,.45);font-family:var(--fh);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.pulse{width:4px;height:4px;border-radius:50%;background:var(--b300);animation:pulse 2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:var(--fh);font-size:clamp(15px,2.2vw,20px);font-weight:900;color:#fff;line-height:1.2;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--b300)}
+.hero-sub{font-size:11px;color:rgba(255,255,255,.4);line-height:1.4}
+.hero-stats{display:flex;align-items:stretch;flex-shrink:0}
+.hs{padding:0 15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:66px;border-left:1px solid rgba(255,255,255,.07)}
+.hs .n{font-family:var(--fh);font-size:17px;font-weight:900;color:#fff;line-height:1}
+.hs .l{font-size:8px;color:rgba(255,255,255,.38);text-transform:uppercase;letter-spacing:.07em}
+.nav{position:sticky;top:0;z-index:200;background:var(--white);box-shadow:0 2px 12px rgba(37,99,235,.09)}
+.nav-inner{display:flex;overflow-x:auto}
+.nav-inner::-webkit-scrollbar{height:0}
+.nb{flex:1;min-width:80px;font-family:var(--fh);color:var(--g400);background:none;border:none;border-bottom:3px solid transparent;cursor:pointer;transition:all .18s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 5px 8px}
+.nb+.nb{border-left:1px solid var(--g100)}
+.nb .ni{font-size:17px;line-height:1;transition:transform .15s}
+.nb .nl{font-size:10px;font-weight:800;line-height:1.15;text-align:center}
+.nb .ns{font-size:8px;font-weight:500;opacity:.6;line-height:1;text-align:center;text-transform:uppercase;letter-spacing:.03em}
+.nb.active{color:var(--b600);border-bottom-color:var(--b600);background:linear-gradient(180deg,#fff,var(--b50))}
+.nb.active .ni{transform:scale(1.1)}
+.nb:hover:not(.active){color:var(--b700);background:var(--b50)}
+@media(max-width:600px){.nb{min-width:60px;padding:7px 4px 6px}.nb .ns{display:none}}
+.sec{display:none;padding:28px 16px;max-width:1240px;margin:0 auto;animation:fi .22s ease}
+.sec.active{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.sh{margin-bottom:22px}.sh h2{font-family:var(--fh);font-size:21px;font-weight:800;color:var(--b900);margin-bottom:5px}
+.sh p{color:var(--g500);font-size:13.5px}
+.caution{background:#fffbeb;border:1.5px solid #fcd34d;border-radius:var(--r);padding:10px 15px;margin-bottom:16px;font-size:12px;color:var(--adk);display:flex;gap:8px;line-height:1.65}
+.info-note{background:var(--b50);border:1px solid var(--b200);border-radius:var(--r);padding:10px 15px;margin-bottom:14px;font-size:12px;color:var(--b800);display:flex;gap:8px;line-height:1.65}
+/* COURSE CARDS */
+.cw{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cc{background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.cc:hover{transform:translateY(-2px);box-shadow:var(--shm)}
+.cc-top{padding:15px 15px 0}
+.cc-r1{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+.cc-ic{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.cc-nm{font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);line-height:1.3;margin-bottom:2px}
+.cc-ab{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.badges{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px}
+.badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px;white-space:nowrap}
+.cc-desc{font-size:12px;color:var(--g500);line-height:1.65;margin-bottom:10px}
+.divr{height:1px;background:var(--b50)}
+.cc-jobs{padding:10px 15px 0}
+.jlbl{font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--g400);margin-bottom:5px}
+.jchips,.wchips{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:9px}
+.jc{font-size:11px;font-weight:500;padding:2px 7px;border-radius:99px;background:var(--b50);border:1px solid var(--b100);color:var(--b700)}
+.wc{font-size:11px;font-weight:500;padding:2px 7px;border-radius:99px;background:var(--tlt);border:1px solid #5eead4;color:var(--teal);display:inline-block;margin:1px}
+.cc-toggle{width:100%;padding:9px;background:var(--b50);border:none;border-top:1px solid var(--b100);cursor:pointer;font-size:11px;font-weight:700;color:var(--b600);font-family:var(--fh);margin-top:auto;display:flex;align-items:center;justify-content:center;gap:4px;transition:background .2s}
+.cc-toggle:hover{background:var(--b100)}
+.cc-extra{display:none;padding:12px 15px;border-top:1px solid var(--b50);background:var(--b20)}
+.cc-extra.open{display:block}
+.sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-bottom:9px}
+.sub-item{font-size:11.5px;color:var(--g600);padding:2px 0;display:flex;align-items:center;gap:5px}
+.sub-item::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--b400);flex-shrink:0}
+/* STREAM NAV BUTTONS */
+.stream-nav{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.snb{padding:7px 14px;border-radius:99px;font-size:12px;font-weight:700;font-family:var(--fh);cursor:pointer;border:1.5px solid var(--b200);background:var(--white);color:var(--g600);transition:all .2s;display:flex;align-items:center;gap:5px}
+.snb.active,.snb:hover{color:#fff;border-color:transparent}
+.snb .cnt{font-size:10px;background:rgba(255,255,255,.25);padding:1px 5px;border-radius:99px;font-weight:700}
+/* SEARCH BAR */
+.sbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:12px 15px;box-shadow:var(--sh);margin-bottom:18px}
+.sbar input,.sbar select{padding:8px 12px;border:1.5px solid var(--b200);border-radius:var(--r);font-family:var(--fb);font-size:13px;background:var(--white);color:var(--g800);outline:none;transition:border .2s}
+.sbar input:focus,.sbar select:focus{border-color:var(--b500)}
+.sbar input{flex:1;min-width:180px}
+.rcount{font-size:12px;color:var(--g400);font-family:var(--fh);font-weight:700;margin-left:auto;white-space:nowrap}
+/* COLLEGES TABLE */
+.col-wrap{overflow-x:auto;border-radius:var(--rl);box-shadow:var(--shm);border:1px solid var(--b100)}
+.col-tbl{width:100%;border-collapse:collapse;font-size:12.5px;min-width:700px}
+.col-tbl thead th{background:var(--b800);color:#fff;padding:10px 12px;font-family:var(--fh);font-size:11px;font-weight:700;text-align:left;position:sticky;top:0;z-index:2}
+.col-tbl tbody tr{border-bottom:1px solid var(--b50);transition:background .12s}
+.col-tbl tbody tr:hover{background:var(--b20)}
+.col-nm{font-family:var(--fh);font-size:13px;font-weight:700;color:var(--b900);line-height:1.3}
+.col-note{font-size:11px;color:var(--g500);margin-top:2px;line-height:1.4}
+.col-loc{font-size:11px;color:var(--g400)}
+.ctag{font-size:10px;font-weight:600;padding:2px 6px;border-radius:99px;background:var(--b50);border:1px solid var(--b100);color:var(--b700);display:inline-block;margin:1px}
+.tdot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:3px;vertical-align:middle}
+.fee-cell{font-size:11px;font-weight:700;color:var(--gdk);white-space:nowrap}
+.vis-btn{font-size:11px;font-weight:700;color:var(--b600);text-decoration:none;padding:4px 9px;border-radius:99px;border:1.5px solid var(--b200);transition:all .15s;display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.vis-btn:hover{background:var(--b600);color:#fff;border-color:var(--b600)}
+.vt-btn{padding:7px 12px;border-radius:var(--r);font-size:12px;font-weight:700;font-family:var(--fh);cursor:pointer;border:1.5px solid var(--b200);background:var(--white);color:var(--g500);transition:all .18s}
+.vt-btn.active{background:var(--b600);border-color:var(--b600);color:#fff}
+/* CAREER SECTOR */
+.sector-tabs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
+.stab{padding:7px 14px;border-radius:99px;font-size:12px;font-weight:700;font-family:var(--fh);cursor:pointer;border:1.5px solid var(--b200);background:var(--white);color:var(--g600);transition:all .2s}
+.stab.active{background:var(--b600);border-color:var(--b600);color:#fff}
+.span{display:none}.span.active{display:block}
+.shero{border-radius:var(--rxl);padding:22px 26px;color:#fff;margin-bottom:18px;position:relative;overflow:hidden}
+.shero::after{content:"";position:absolute;right:-20px;top:-20px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.06)}
+.shero h3{font-family:var(--fh);font-size:19px;font-weight:900;margin-bottom:6px;position:relative;z-index:1}
+.shero p{font-size:12.5px;color:rgba(255,255,255,.76);line-height:1.75;max-width:600px;position:relative;z-index:1}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-bottom:18px}
+.rc2{background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:14px;box-shadow:var(--sh)}
+.rt{font-family:var(--fh);font-size:13px;font-weight:800;color:var(--b900);margin-bottom:4px}
+.rpkg{font-size:10px;font-weight:700;background:var(--glt);color:var(--gdk);padding:2px 7px;border-radius:99px;display:inline-block;margin-bottom:4px}
+.rco{font-size:10px;color:var(--b600);font-weight:600;background:var(--b50);padding:2px 6px;border-radius:99px;display:inline-block;margin-bottom:5px}
+.rdesc{font-size:11.5px;color:var(--g500);line-height:1.6}
+.ebox{background:var(--b50);border-radius:var(--rl);padding:13px 16px;margin-bottom:16px}
+.ebox h4{font-family:var(--fh);font-size:10px;font-weight:800;color:var(--b700);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+.ec{font-size:11.5px;font-weight:600;background:var(--white);border:1px solid var(--b200);color:var(--b700);padding:4px 11px;border-radius:99px;display:inline-block;margin:2px}
+/* COMPARE */
+.cmp-sel{width:100%;padding:10px 12px;border:1.5px solid var(--b200);border-radius:var(--r);font-family:var(--fb);font-size:13px;background:var(--white);color:var(--g800);outline:none}
+/* TIMELINE */
+.tl{padding-left:30px;position:relative;margin-bottom:24px}
+.tl::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--b400),var(--b100))}
+.tl-item{position:relative;margin-bottom:18px}
+.tl-dot{position:absolute;left:-23px;top:4px;width:16px;height:16px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--b300)}
+/* QUOTA CARDS */
+.qc{background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);overflow:hidden;box-shadow:var(--sh)}
+.qhead{padding:12px 16px;color:#fff;display:flex;align-items:center;gap:9px}
+.qbody{padding:13px 16px}
+.qlbl{font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--g400);margin-bottom:3px;margin-top:8px}
+/* ABROAD */
+.abroad-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:17px;margin-bottom:28px}
+/* DATA TABLE */
+.dtbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.dtbl thead th{background:var(--b800);color:#fff;padding:10px 12px;font-family:var(--fh);font-size:11px;font-weight:700;text-align:left}
+.dtbl tbody tr{border-bottom:1px solid var(--b50)}
+.dtbl tbody tr:nth-child(even){background:var(--b20)}
+.dtbl td{padding:10px 12px;vertical-align:middle}
+.no-res{text-align:center;padding:44px 20px;color:var(--g400);grid-column:1/-1;font-size:14px}
+.page-footer{background:#1e293b;color:#94a3b8;padding:20px;font-size:11.5px;line-height:1.8;border-top:2px solid #334155}
+.page-footer a{color:#60a5fa;text-decoration:none}
+</style>
+</head>
+<body>
+
+<!-- DISCLAIMER -->
+<div id="disc">
+  <div class="msg"><span style="font-size:16px;flex-shrink:0">⚠️</span>
+    <div><strong style="color:#fbbf24">DISCLAIMER &amp; SOURCES:</strong> Compiled from TNGASA (tngasa.in), Directorate of Collegiate Education TN, TNAU, TNDALU, careers360.com, shiksha.com, studyintn.com and other public portals. Fees, cutoffs and dates are <strong>approximate and change yearly.</strong> Always verify at official portals before applying.</div>
+  </div>
+  <div style="display:flex;gap:7px;flex-shrink:0">
+    <a href="https://tngasa.in" target="_blank" style="font-size:11px;font-weight:700;background:#2563eb;color:#fff;padding:5px 11px;border-radius:99px;text-decoration:none;white-space:nowrap">✅ tngasa.in</a>
+    <button onclick="document.getElementById('disc').style.display='none'" style="background:rgba(255,255,255,.15);border:none;color:#fff;cursor:pointer;padding:5px 10px;border-radius:99px;font-size:11px;font-weight:700">✕</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="badge-row"><span class="pulse"></span>Tamil Nadu · Class of 2026 · All Streams — Arts, Science, Commerce &amp; More</div>
+      <h1>All Courses Guide <em>After 12th — Tamil Nadu 2026</em></h1>
+      <p class="hero-sub">Arts · Science · Commerce · Law · Agriculture · Architecture · Hotel Mgmt · Media · Polytechnic · ITI · and more — complete guide excluding Engineering &amp; Medical</p>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><div class="n">10</div><div class="l">Streams</div></div>
+      <div class="hs"><div class="n">120+</div><div class="l">Courses</div></div>
+      <div class="hs"><div class="n">164+</div><div class="l">Govt Colleges</div></div>
+      <div class="hs"><div class="n">All Groups</div><div class="l">TN 2026</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+  <div class="nav-inner">
+    <button class="nb active" onclick="showSec('courses',this)"><span class="ni">🎓</span><span class="nl">All Courses</span><span class="ns">120+ Options</span></button>
+    <button class="nb" onclick="showSec('career',this)"><span class="ni">💼</span><span class="nl">Career &amp; Jobs</span><span class="ns">Sectors · Salary</span></button>
+    <button class="nb" onclick="showSec('colleges',this)"><span class="ni">🏛️</span><span class="nl">Colleges</span><span class="ns">164+ Listed</span></button>
+    <button class="nb" onclick="showSec('predictor',this)"><span class="ni">🎯</span><span class="nl">Admission Guide</span><span class="ns">How to Apply</span></button>
+    <button class="nb" onclick="showSec('quota',this)"><span class="ni">🎫</span><span class="nl">All Quotas</span><span class="ns">Who Can Apply</span></button>
+    <button class="nb" onclick="showSec('dates',this)"><span class="ni">📅</span><span class="nl">Dates &amp; Steps</span><span class="ns">TNGASA 2026</span></button>
+    <button class="nb" onclick="showSec('documents',this)"><span class="ni">📄</span><span class="nl">Documents</span><span class="ns">Checklist</span></button>
+    <button class="nb" onclick="showSec('hostel',this)"><span class="ni">🏠</span><span class="nl">Hostel &amp; Fees</span><span class="ns">Charges</span></button>
+    <button class="nb" onclick="showSec('abroad',this)"><span class="ni">🌍</span><span class="nl">Work Abroad</span><span class="ns">Countries · Salary</span></button>
+    <button class="nb" onclick="showSec('compare',this)"><span class="ni">⚖️</span><span class="nl">Compare</span><span class="ns">Side by Side</span></button>
+    <button class="nb" onclick="showSec('parents',this)"><span class="ni">👨‍👩‍👧</span><span class="nl">For Parents</span><span class="ns">Guide · Share</span></button>
+  </div>
+</div>
+
+<!-- ===== COURSES ===== -->
+<div class="sec active" id="sec-courses">
+  <div class="sh"><h2>🎓 All Courses After 12th — Tamil Nadu 2026</h2><p>120+ courses across 10 streams. Filter by stream or search by course name, job role or keyword. Click any card to expand admission details, subjects and fee.</p></div>
+  <div class="caution"><span>⚠️</span><span><strong>Note:</strong> Engineering and Medical courses have their own separate detailed guides. This guide covers everything else. Source: Directorate of Collegiate Education TN, TNGASA, university websites and careers360.com.</span></div>
+  <div class="sbar">
+    <input type="text" id="cSrch" placeholder="Search course, job role or keyword (e.g. BCom, Law, Farming, Animation)…" oninput="filterCourses()"/>
+    <select id="cStream" onchange="filterCourses()">
+      <option value="">All Streams</option>
+      <option value="arts">🎭 Arts &amp; Humanities</option>
+      <option value="sci">🔬 Science (BSc/BCA/B.Pharm)</option>
+      <option value="com">💼 Commerce &amp; Business</option>
+      <option value="law">⚖️ Law</option>
+      <option value="agri">🌾 Agriculture &amp; Allied</option>
+      <option value="design">🎨 Architecture &amp; Design</option>
+      <option value="hotel">🏨 Hotel &amp; Tourism</option>
+      <option value="media">📸 Media &amp; Performing Arts</option>
+      <option value="poly">🔧 Polytechnic &amp; ITI</option>
+      <option value="edu">📚 Education &amp; Teaching</option>
+    </select>
+    <select id="cDem" onchange="filterCourses()">
+      <option value="">All Demand</option>
+      <option value="Very High">🔥 Very High</option>
+      <option value="High">📈 High</option>
+      <option value="Medium">📊 Medium</option>
+    </select>
+    <span class="rcount" id="cCnt"></span>
+  </div>
+  <div class="stream-nav" id="streamNav"></div>
+  <div class="cw" id="coursesWrap"></div>
+</div>
+
+<!-- ===== CAREER ===== -->
+<div class="sec" id="sec-career">
+  <div class="sh"><h2>💼 Career &amp; Job Scope — All Streams</h2><p>Every career sector open to Arts, Science, Commerce, Law, Agriculture and other stream graduates. Tap a sector to explore roles, salaries and employers.</p></div>
+  <div class="sector-tabs" id="sectorTabs"></div>
+  <div id="sectorPanels"></div>
+</div>
+
+<!-- ===== COLLEGES ===== -->
+<div class="sec" id="sec-colleges">
+  <div class="sh"><h2>🏛️ College Directory — Tamil Nadu Arts, Science &amp; More</h2><p>164 Govt &amp; Aided colleges under TNGASA plus top private and autonomous colleges across all districts.</p></div>
+  <div style="background:linear-gradient(135deg,var(--b900),var(--b700));border-radius:var(--rl);padding:16px 20px;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+    <div style="color:#fff;flex:1;min-width:180px"><div style="font-family:var(--fh);font-size:15px;font-weight:800;margin-bottom:3px">TNGASA Network — Govt &amp; Aided Colleges</div><div style="font-size:12px;color:rgba(255,255,255,.6)">164 Govt &amp; Aided colleges · tngasa.in portal · All 33 districts · Application fee: ₹2 only</div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <div style="background:rgba(255,255,255,.12);border-radius:var(--r);padding:8px 14px;text-align:center"><div style="font-family:var(--fh);font-size:18px;font-weight:900;color:#fff">164</div><div style="font-size:9px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.06em">TNGASA Colleges</div></div>
+      <div style="background:rgba(255,255,255,.12);border-radius:var(--r);padding:8px 14px;text-align:center"><div style="font-family:var(--fh);font-size:18px;font-weight:900;color:#fff">₹2</div><div style="font-size:9px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.06em">Application Fee</div></div>
+      <div style="background:rgba(255,255,255,.12);border-radius:var(--r);padding:8px 14px;text-align:center"><div style="font-family:var(--fh);font-size:18px;font-weight:900;color:#fff">33</div><div style="font-size:9px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.06em">Districts</div></div>
+    </div>
+  </div>
+  <div class="sbar">
+    <input type="text" id="colSrch" placeholder="Search college name, city, district or course…" oninput="filterCol()"/>
+    <select id="colType" onchange="filterCol()"><option value="">All Types</option><option value="Govt">Govt / Aided</option><option value="Autonomous">Autonomous</option><option value="Deemed">Deemed</option><option value="Private">Private</option></select>
+    <select id="colDist" onchange="filterCol()"><option value="">All Districts</option></select>
+    <span class="rcount" id="colCnt"></span>
+    <div style="display:flex;gap:4px">
+      <button class="vt-btn active" id="vt-table" onclick="setColView('table')">☰ Table</button>
+      <button class="vt-btn" id="vt-card" onclick="setColView('card')">⊞ Cards</button>
+    </div>
+  </div>
+  <div id="colGrid"></div>
+</div>
+
+<!-- ===== ADMISSION GUIDE ===== -->
+<div class="sec" id="sec-predictor">
+  <div class="sh"><h2>🎯 Admission Guide — How to Apply for Each Stream</h2><p>Every stream has a different admission portal and process. This section explains how to apply for each stream category — no single exam covers all.</p></div>
+  <div class="caution"><span>⚠️</span><span>Admission portals and dates change yearly. All dates below are based on 2025/2026 patterns. Always verify at the respective official portal before applying.</span></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin-bottom:28px" id="admissionCards"></div>
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:14px">📊 Stream-wise Minimum Eligibility</div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100)">
+    <table class="dtbl" style="min-width:620px">
+      <thead><tr><th>Stream / Course</th><th>Eligible 12th Groups</th><th>Min %</th><th>Entrance Required</th><th>Apply At</th></tr></thead>
+      <tbody id="eligTable"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ===== QUOTAS ===== -->
+<div class="sec" id="sec-quota">
+  <div class="sh"><h2>🎫 Complete Quota Guide — TNGASA &amp; Other Admissions 2026</h2><p>Every reservation category, special quota and eligibility rule for Arts, Science and Commerce college admissions in Tamil Nadu.</p></div>
+  <div class="caution"><span>⚠️</span><span><strong>Source:</strong> Directorate of Collegiate Education TN, TNGASA Brochure 2025, Anna University quota norms. Percentages can change annually. Download current brochure from <a href="https://tngasa.in" target="_blank" style="color:var(--adk);font-weight:700">tngasa.in</a> before applying.</span></div>
+
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:12px">📊 How Seats Are Distributed</div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100);margin-bottom:26px">
+    <table class="dtbl" style="min-width:560px">
+      <thead><tr><th>Seat Pool</th><th style="text-align:center">%</th><th>Managed By</th><th>Who Is Eligible</th></tr></thead>
+      <tbody>
+        <tr><td style="font-weight:700;color:var(--gdk)">Govt / Aided Colleges — TNGASA</td><td style="text-align:center;font-weight:800;color:var(--gdk)">100%</td><td style="font-size:12px">Directorate of Collegiate Education via tngasa.in</td><td style="font-size:12px">TN domicile candidates (12th from TN or affiliated boards)</td></tr>
+        <tr><td style="font-weight:700">Private Aided Degree Colleges</td><td style="text-align:center;font-weight:800">Merit based</td><td style="font-size:12px">Individual college + DCE</td><td style="font-size:12px">All candidates. Direct application to college.</td></tr>
+        <tr><td style="font-weight:700;color:var(--purple)">Autonomous Private Colleges</td><td style="text-align:center;font-weight:800;color:var(--purple)">Merit</td><td style="font-size:12px">College own counselling</td><td style="font-size:12px">All candidates. Apply directly to college website.</td></tr>
+        <tr><td style="font-weight:700;color:var(--amber)">Deemed Universities</td><td style="text-align:center;font-weight:800;color:var(--amber)">Merit</td><td style="font-size:12px">University own admission</td><td style="font-size:12px">Any Indian student. No domicile restriction.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:8px">🏷️ Community Category Reservation</div>
+  <div class="info-note"><span>ℹ️</span><span>Applies to Govt &amp; Aided colleges under TNGASA. Source: DCE TN / TNGASA 2025 brochure.</span></div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100);margin-bottom:26px">
+    <table class="dtbl" style="min-width:520px"><thead><tr><th>Category</th><th style="text-align:center">%</th><th>Who Qualifies</th><th>Key Document</th></tr></thead><tbody id="comBody"></tbody></table>
+  </div>
+
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:8px">⭐ Special Quotas</div>
+  <div class="caution"><span>⚠️</span><span>Horizontal quotas apply within each community category. Declare during TNGASA registration — failing to declare = OC treatment.</span></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-bottom:26px" id="sqDiv"></div>
+
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:12px">🗺️ Students from Other States / CBSE / ICSE</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:22px" id="osDiv"></div>
+</div>
+
+<!-- ===== DATES ===== -->
+<div class="sec" id="sec-dates">
+  <div class="sh"><h2>📅 Admission Dates &amp; Step-by-Step Process — 2026</h2><p>TNGASA and all other admission portals — complete timeline, registration steps and critical deadlines.</p></div>
+  <div style="background:#fff7ed;border:1.5px solid #fb923c;border-radius:var(--rl);padding:13px 17px;margin-bottom:20px;display:flex;gap:10px">
+    <span style="font-size:20px;flex-shrink:0">🔔</span>
+    <div style="font-size:13px;color:#9a3412;line-height:1.7"><strong>Live Update — May 2026:</strong> TNGASA 2026 UG application opened <strong>May 7, 2026</strong> at <a href="https://tngasa.in" target="_blank" style="color:var(--b700);font-weight:700">tngasa.in</a>. Application fee is just ₹2. Merit list expected May 30, 2026. Always verify current dates at official portal.</div>
+  </div>
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:14px">🗓️ Master Timeline — TNGASA 2026</div>
+  <div class="tl" id="timeline"></div>
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:12px">📋 TNGASA Step-by-Step Process</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-bottom:24px" id="processSteps"></div>
+  <div style="font-family:var(--fh);font-size:16px;font-weight:800;color:var(--b900);margin-bottom:12px">📋 Other Admission Portals — Stream-wise</div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100)">
+    <table class="dtbl" style="min-width:560px">
+      <thead><tr><th>Stream / Course</th><th>Portal</th><th>Expected Dates</th><th>Application Fee</th></tr></thead>
+      <tbody id="portalTable"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ===== DOCUMENTS ===== -->
+<div class="sec" id="sec-documents">
+  <div class="sh"><h2>📄 Documents Checklist</h2><p>What to prepare for TNGASA and other college admissions. Keep originals + 3 sets of photocopies.</p></div>
+  <div style="display:flex;gap:7px;margin-bottom:18px;flex-wrap:wrap" id="docTabs">
+    <button onclick="showDocTab('reg',this)" style="padding:8px 17px;border-radius:99px;font-family:var(--fh);font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid var(--b600);background:var(--b600);color:#fff">📝 Registration</button>
+    <button onclick="showDocTab('join',this)" style="padding:8px 17px;border-radius:99px;font-family:var(--fh);font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid var(--b200);background:var(--white);color:var(--g600)">🏛️ College Joining</button>
+    <button onclick="showDocTab('all',this)" style="padding:8px 17px;border-radius:99px;font-family:var(--fh);font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid var(--b200);background:var(--white);color:var(--g600)">📦 All Documents</button>
+  </div>
+  <div id="docContent"></div>
+  <div style="background:var(--b50);border-radius:var(--rl);padding:16px 20px;margin-top:18px;border:1px solid var(--b100)">
+    <div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);margin-bottom:11px">💡 Pro Tips</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px">
+      <div style="background:var(--white);border-radius:var(--r);padding:10px 12px;font-size:12px;color:var(--g700);line-height:1.6;display:flex;gap:7px"><span>⏰</span><span><strong>Community certificate</strong> takes 2–4 weeks from Tahsildar. Apply now — don't wait for results.</span></div>
+      <div style="background:var(--white);border-radius:var(--r);padding:10px 12px;font-size:12px;color:var(--g700);line-height:1.6;display:flex;gap:7px"><span>📸</span><span>Get <strong>15+ passport photos</strong> with white background. Same photo used across all forms.</span></div>
+      <div style="background:var(--white);border-radius:var(--r);padding:10px 12px;font-size:12px;color:var(--g700);line-height:1.6;display:flex;gap:7px"><span>💾</span><span>Scan all docs as PDF + JPG. Photo 50–100 KB JPG. Documents max 300 KB. Store on Google Drive.</span></div>
+      <div style="background:var(--white);border-radius:var(--r);padding:10px 12px;font-size:12px;color:var(--g700);line-height:1.6;display:flex;gap:7px"><span>💰</span><span>TNGASA fee is only ₹2 online. Keep debit card / UPI ready. Law (CLAT) fee ~₹4000. NATA (Arch) ~₹2000.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== HOSTEL & FEES ===== -->
+<div class="sec" id="sec-hostel">
+  <div class="sh"><h2>🏠 Hostel Facilities &amp; Fee Structure</h2><p>What it actually costs — tuition, hostel, mess and hidden charges for govt, autonomous and private arts &amp; science colleges.</p></div>
+  <div class="caution"><span>⚠️</span><span><strong>Source:</strong> DCE TN, university official notices, shiksha.com and collegedunia.com (2025-26 data). Fees change annually — always confirm with college directly.</span></div>
+  <div style="font-family:var(--fh);font-size:15px;font-weight:800;color:var(--b900);margin-bottom:8px">⭐ College Ratings</div>
+  <div class="info-note"><span>ℹ️</span><span>Editorial estimates from student reviews on shiksha.com and careers360.com. Not official NAAC grades.</span></div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100);margin-bottom:22px">
+    <table class="dtbl" style="min-width:660px"><thead><tr><th>College</th><th style="text-align:center">Overall</th><th style="text-align:center">Hostel</th><th style="text-align:center">Academic</th><th style="text-align:center">Placement</th><th>Hostel Fee/yr</th><th>Mess/mo</th></tr></thead><tbody id="ratBody"></tbody></table>
+  </div>
+  <div style="font-family:var(--fh);font-size:15px;font-weight:800;color:var(--b900);margin-bottom:8px">💰 Complete Fee Structure 2025–26</div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100);margin-bottom:20px">
+    <table class="dtbl" style="min-width:680px"><thead><tr><th>College Type</th><th style="text-align:center">Tuition/yr</th><th style="text-align:center">Hostel/yr</th><th style="text-align:center">Mess/mo</th><th style="text-align:center">Other</th><th style="text-align:center">3-yr Total</th></tr></thead><tbody id="feeBody"></tbody></table>
+  </div>
+  <div style="font-family:var(--fh);font-size:15px;font-weight:800;color:var(--b900);margin-bottom:12px">🏠 Hostel Types</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-bottom:20px" id="hostelCards"></div>
+  <div style="background:var(--alt);border:1.5px solid #fbbf24;border-radius:var(--rl);padding:16px 20px;margin-bottom:16px">
+    <div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--adk);margin-bottom:10px">⚠️ Hidden &amp; Extra Charges to Watch For</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:7px" id="hidChg"></div>
+  </div>
+  <div style="background:var(--glt);border:1px solid #86efac;border-radius:var(--rl);padding:16px 20px">
+    <div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--gdk);margin-bottom:10px">✅ Scholarships &amp; Fee Waivers</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:9px" id="scholCards"></div>
+  </div>
+</div>
+
+<!-- ===== ABROAD ===== -->
+<div class="sec" id="sec-abroad">
+  <div class="sh"><h2>🌍 Work &amp; Study Abroad After These Courses</h2><p>International opportunities for Arts, Science, Commerce, Law, Agriculture and other graduates. Countries, routes, salary expectations.</p></div>
+  <div class="caution"><span>⚠️</span><span>Salary figures are approximate from LinkedIn Salary, Glassdoor and industry reports (2024-25). Immigration rules change — verify with respective country's embassy or official immigration portal.</span></div>
+  <div class="abroad-grid" id="abroadGrid"></div>
+  <div style="font-family:var(--fh);font-size:15px;font-weight:800;color:var(--b900);margin-bottom:8px">📋 Course-wise International Pathway</div>
+  <div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100)">
+    <table class="dtbl" style="min-width:580px"><thead><tr><th>Stream / Course</th><th>Best Countries</th><th>Route</th><th>Avg Salary Abroad</th><th>PG Required?</th></tr></thead><tbody id="abroadTableBody"></tbody></table>
+  </div>
+</div>
+
+<!-- ===== COMPARE ===== -->
+<div class="sec" id="sec-compare">
+  <div class="sh"><h2>⚖️ Compare Any Two Courses</h2><p>Select any two courses from any stream for a side-by-side comparison.</p></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px">
+    <select id="cmp1" onchange="renderCmp()" class="cmp-sel"><option value="">-- Select Course 1 --</option></select>
+    <select id="cmp2" onchange="renderCmp()" class="cmp-sel"><option value="">-- Select Course 2 --</option></select>
+  </div>
+  <div id="cmpResult" style="text-align:center;padding:40px;color:var(--g400);background:var(--white);border-radius:var(--rl);border:1.5px dashed var(--b200);font-size:14px">⚖️<br/><br/>Select two courses above to compare.</div>
+</div>
+
+<!-- ===== PARENTS ===== -->
+<div class="sec" id="sec-parents">
+  <div class="sh"><h2>👨‍👩‍👧 For Parents — Complete Guide</h2><p>Everything you need to guide your child through non-Engineering non-Medical course options in Tamil Nadu.</p></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:15px;margin-bottom:24px" id="pCards"></div>
+  <div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:20px;box-shadow:var(--sh);margin-bottom:14px">
+    <div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);margin-bottom:10px">📲 WhatsApp Message — Students (English)</div>
+    <div id="msg-en" style="background:var(--g50);border:1px solid var(--g200);border-radius:var(--r);padding:13px;font-size:13px;color:var(--g700);line-height:1.8;white-space:pre-line">🎓 Complete Course Guide After 12th — Tamil Nadu 2026!
+
+Engineering & Medical are not the only options. 120+ courses across all streams:
+
+🎭 Arts (BA): Civil Services IAS/IPS, Journalism, Teaching, Law, Social Work
+🔬 Science (BSc/BCA/B.Pharm): IT companies, Research, Pharmacy, Healthcare
+💼 Commerce (BCom/BBA/CA/CMA/CS): Banking, Finance, CA, Business
+⚖️ Law (BA LLB 5yr): Legal profession, Corporate law, Judiciary
+🌾 Agriculture (BSc Ag, Fisheries, Forestry): Govt jobs, NABARD, ICAR
+🎨 Architecture & Design (B.Arch, B.Des, Fashion): Creative careers
+🏨 Hotel Management & Tourism: 5-star hotels, airlines, global scope
+📸 Mass Communication & Film: OTT boom, Digital media
+🔧 Polytechnic Diploma: ITI trades + Lateral entry to BE 2nd year!
+📚 B.Ed / Teaching: Teacher Eligibility Tests, Govt school jobs
+
+Apply at: tngasa.in (Opened May 7, 2026 — Fee just ₹2!)
+Share with Arts, Commerce and Science group friends!</div>
+    <button onclick="copyMsg('msg-en',this)" style="margin-top:10px;padding:8px 18px;background:var(--b600);color:#fff;border:none;border-radius:99px;font-family:var(--fh);font-size:12px;font-weight:700;cursor:pointer">📋 Copy</button>
+  </div>
+  <div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:20px;box-shadow:var(--sh)">
+    <div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);margin-bottom:10px">📲 WhatsApp — Parents (Tamil)</div>
+    <div id="msg-ta" style="background:var(--g50);border:1px solid var(--g200);border-radius:var(--r);padding:13px;font-size:13px;color:var(--g700);line-height:1.8;white-space:pre-line">🙏 மதிப்பிற்குரிய பெற்றோர்களே,
+
+Engineering மற்றும் Medical மட்டுமில்லை — 120+ வழிகள் உள்ளன!
+
+🎭 Arts (BA): IAS/IPS Civil Services, Journalism, Teaching
+🔬 Science (BSc/BCA/B.Pharm): IT companies, Research, Healthcare
+💼 Commerce (BCom/BBA/CA): Banking, Finance, Business
+⚖️ Law (BA LLB 5 years): Advocate, Judge, Corporate Lawyer
+🌾 Agriculture (TNAU): Govt Agricultural Officer, NABARD
+🎨 Architecture/Design: B.Arch, Fashion Design
+🏨 Hotel Management: 5-star hotels, airlines, global career
+📸 Mass Communication: OTT, Digital media boom
+🔧 Polytechnic/ITI: Diploma → Engineering 2nd year direct entry!
+📚 B.Ed: Govt school TET teacher job
+
+TNGASA 2026 Registration திறந்துள்ளது — tngasa.in
+Application fee: வெறும் ₹2 மட்டுமே!
+
+Arts மற்றும் Commerce மாணவர்களுக்கும் பகிருங்கள்!</div>
+    <button onclick="copyMsg('msg-ta',this)" style="margin-top:10px;padding:8px 18px;background:var(--b600);color:#fff;border:none;border-radius:99px;font-family:var(--fh);font-size:12px;font-weight:700;cursor:pointer">📋 Copy</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="page-footer">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:14px">
+      <div><div style="font-family:var(--fh);font-size:12px;font-weight:700;color:#e2e8f0;margin-bottom:6px">📚 Official Sources</div>
+        <div>• <a href="https://tngasa.in">tngasa.in</a> — TNGASA Official Portal</div>
+        <div>• <a href="https://www.tnau.ac.in">tnau.ac.in</a> — TN Agricultural University</div>
+        <div>• <a href="https://www.tndalu.ac.in">tndalu.ac.in</a> — TN Ambedkar Law University</div>
+        <div>• <a href="https://www.dge.tn.gov.in">dge.tn.gov.in</a> — Directorate of Govt Examinations</div>
+      </div>
+      <div><div style="font-family:var(--fh);font-size:12px;font-weight:700;color:#e2e8f0;margin-bottom:6px">🔗 Reference Portals</div>
+        <div>• careers360.com · shiksha.com · studyintn.com</div>
+        <div>• collegedunia.com · getmyuni.com · tngasa.com</div>
+        <div>• Directorate of Collegiate Education TN</div>
+      </div>
+      <div><div style="font-family:var(--fh);font-size:12px;font-weight:700;color:#fbbf24;margin-bottom:6px">⚠️ Caution</div>
+        <div style="color:#fde68a;font-size:11px">All fees, dates, cutoffs and course details are approximate. Always verify at official portals before applying. Not affiliated with any govt body. Last updated May 2026.</div>
+      </div>
+    </div>
+    <div style="border-top:1px solid #334155;padding-top:11px;text-align:center;color:#64748b;font-size:11px">
+      TN All Courses Guide 2026 · Arts, Science, Commerce, Law, Agriculture &amp; More · Compiled from public sources · Not affiliated with any govt body
+    </div>
+  </div>
+</div>
+
+<script>
+const courses=[
+{id:'ba-eng',n:'BA English Language & Literature',ab:'BA English',stream:'arts',ic:'📖',ibg:'#ede9fe',dem:'High',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:70,elig:'Any 12th stream. Min 50%.',exam:'Merit-based · TNGASA for Govt colleges',fee:'₹2K–₹8K/yr Govt · ₹25K–₹60K/yr Pvt',desc:'Language, literature, communication and writing. Gateway to UPSC civil services, journalism, content writing, teaching, PR and corporate communication.',jobs:['Content Writer','Journalist','IAS/IPS (UPSC)','English Teacher','PR Executive','Copywriter','Academic Researcher'],where:['Media companies','Schools & Colleges','Govt (UPSC/TNPSC)','IT companies (tech writing)','Publishing houses'],subs:['British Literature','American Literature','Linguistics','Creative Writing','Communication Skills','Literary Theory']},
+{id:'ba-hist',n:'BA History',ab:'BA History',stream:'arts',ic:'🏛️',ibg:'#ede9fe',dem:'High',dur:'3 yrs',sal:'₹2.5–5 LPA',sp:68,elig:'Any 12th stream.',exam:'Merit-based · TNGASA',fee:'₹2K–₹8K/yr Govt · ₹20K–₹50K/yr Pvt',desc:'Civilisations, political movements and social history. Strongest UPSC/TNPSC preparation foundation. Heritage, museums and archaeology careers.',jobs:['IAS/IPS Officer','History Teacher','Archaeologist','Museum Curator','Heritage Consultant','Policy Researcher'],where:['Govt (UPSC/TNPSC)','Archaeological Survey of India','Schools & Colleges','Museums','Research Institutes'],subs:['Ancient History','Medieval History','Modern History','World History','Indian Constitution','Historiography']},
+{id:'ba-econ',n:'BA Economics',ab:'BA Economics',stream:'arts',ic:'📈',ibg:'#ede9fe',dem:'High',dur:'3 yrs',sal:'₹3–8 LPA',sp:75,elig:'Any 12th stream. Commerce/Science preferred.',exam:'Merit-based · TNGASA',fee:'₹2K–₹8K/yr Govt · ₹25K–₹65K/yr Pvt',desc:'Economic systems, policy, markets and data analysis. Excellent for UPSC, RBI, banking, consulting and data analyst careers.',jobs:['Economic Analyst','IAS/RBI Officer','Data Analyst','Policy Researcher','Banking Officer','Finance Consultant'],where:['RBI/NABARD','Govt Economic Dept','Banks','Research firms','Consulting companies'],subs:['Micro Economics','Macro Economics','Statistics','Econometrics','Indian Economy','Public Finance','Development Economics']},
+{id:'ba-psych',n:'BA / BSc Psychology',ab:'BA Psychology',stream:'arts',ic:'🧠',ibg:'#ede9fe',dem:'High',dur:'3 yrs',sal:'₹3–8 LPA',sp:72,elig:'Any 12th stream.',exam:'Merit-based',fee:'₹5K–₹50K/yr',desc:'Human behaviour and mental processes. Growing demand in HR, counselling, clinical psychology and corporate wellness. MSc required for clinical roles.',jobs:['Clinical Psychologist (PG)','HR Specialist','School Counsellor','Corporate Wellness Lead','UX Researcher'],where:['Hospitals / Mental Health','HR Departments','Schools','Tech companies (UX)','NGOs'],subs:['Developmental Psychology','Abnormal Psychology','Social Psychology','Research Methods','Cognitive Psychology','Counselling']},
+{id:'ba-soc',n:'BA Sociology / BSW Social Work',ab:'BA Sociology / BSW',stream:'arts',ic:'🤝',ibg:'#ede9fe',dem:'Medium',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:62,elig:'Any 12th stream.',exam:'Merit-based · TNGASA',fee:'₹2K–₹8K/yr Govt · ₹20K–₹50K/yr Pvt',desc:'Society, communities and social issues. Strong for NGO sector, govt welfare departments, UN/UNICEF and development organisations.',jobs:['Social Worker','NGO Programme Manager','Govt Welfare Officer','Community Developer','HR Officer'],where:['NGOs','Govt welfare depts','UN agencies (PG path)','Hospitals (medical social work)','Corporate CSR'],subs:['Sociology Theory','Social Policy','Community Development','Human Rights','Research Methods','Field Practicum']},
+{id:'ba-polsci',n:'BA Political Science',ab:'BA Political Science',stream:'arts',ic:'🗳️',ibg:'#ede9fe',dem:'High',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:68,elig:'Any 12th stream.',exam:'Merit-based · TNGASA',fee:'₹2K–₹8K/yr Govt · ₹20K–₹50K/yr Pvt',desc:'Government, political theory and international relations. Direct preparation for UPSC, TNPSC and IFS (Indian Foreign Service).',jobs:['IAS/IPS Officer','Political Analyst','Journalist','Diplomat (IFS)','NGO Policy Researcher'],where:['Government (UPSC/TNPSC)','Media & News','Think tanks','NGOs','International organisations'],subs:['Indian Government & Politics','Political Theory','International Relations','Public Administration','Indian Constitution','Comparative Politics']},
+{id:'bfa',n:'BFA — Bachelor of Fine Arts',ab:'BFA',stream:'arts',ic:'🖼️',ibg:'#ede9fe',dem:'Medium',dur:'4 yrs',sal:'₹2.5–8 LPA',sp:60,elig:'Any 12th stream. Portfolio/entrance exam.',exam:'Portfolio + Entrance test (institution-specific)',fee:'₹15K–₹80K/yr',desc:'Painting, sculpture, printmaking and visual arts. Career in fine arts, art education, gallery curation and creative industries including films and advertising.',jobs:['Fine Artist','Art Teacher','Gallery Curator','Art Director','Set Designer','Illustrator'],where:['Art galleries','Animation studios','Ad agencies','Schools','Government art academies','Film industry'],subs:['Drawing','Painting','Sculpture','Art History','Printmaking','Visual Arts Theory','Portfolio Development']},
+{id:'bed',n:'B.Ed — Bachelor of Education',ab:'B.Ed',stream:'edu',ic:'📚',ibg:'#e0f2fe',dem:'High',dur:'2 yrs (after any UG)',sal:'₹2.5–6 LPA',sp:72,elig:'Any UG degree (BA/BCom/BSc). Min 50%.',exam:'TNGASA-B.Ed entrance test',fee:'₹10K–₹60K/yr',desc:'Teaching qualification. Mandatory for govt school teaching jobs. After B.Ed, appear for TN TET (Teacher Eligibility Test) for Govt school appointment.',jobs:['School Teacher (Govt)','School Teacher (Pvt)','School Principal (career path)','Education Officer','Curriculum Designer','Tutor'],where:['Govt schools (TN Govt TET appointment)','CBSE schools','International schools','Education NGOs','Online education'],subs:['Pedagogy','Psychology of Learning','Subject Methods','Educational Technology','Classroom Management','Teaching Practice']},
+{id:'bsc-cs',n:'BSc Computer Science',ab:'BSc CS',stream:'sci',ic:'💻',ibg:'#ccfbf1',dem:'Very High',dur:'3 yrs',sal:'₹3–8 LPA',sp:85,elig:'Science group (PCM or PCB+Maths).',exam:'Merit-based · TNGASA / college direct',fee:'₹5K–₹30K/yr Govt · ₹30K–₹90K/yr Pvt',desc:'Core computer science. Faster and cheaper path to IT industry than B.E. Can pursue MSc/MCA for growth. Good for any student who likes coding.',jobs:['Software Developer','Data Analyst','Web Developer','System Analyst','Database Admin','IT Support Eng'],where:['IT companies TCS Wipro Infosys','Startups','Banks','Govt IT depts','Product companies'],subs:['C/Java/Python Programming','Data Structures','DBMS','Networking','OS','Web Development','Algorithms']},
+{id:'bca',n:'BCA — Bachelor of Computer Applications',ab:'BCA',stream:'sci',ic:'📱',ibg:'#ccfbf1',dem:'Very High',dur:'3 yrs',sal:'₹3–8 LPA',sp:84,elig:'Any 12th stream with Maths.',exam:'Merit-based · TNGASA / college direct',fee:'₹5K–₹35K/yr Govt · ₹30K–₹1L/yr Pvt',desc:'Application development degree. Open to ANY stream student with Maths. More industry-oriented than BSc CS. Strong gateway to MCA and software careers.',jobs:['App Developer','Web Developer','Software Engineer','System Admin','Business Analyst','IT Consultant'],where:['IT companies','Banks IT dept','Startups','Govt IT projects','E-commerce companies'],subs:['Programming','Database','Web Tech','Software Engineering','Networking','Mobile Apps','Cloud Computing']},
+{id:'bsc-bio',n:'BSc Biotechnology / Microbiology',ab:'BSc Biotech',stream:'sci',ic:'🧬',ibg:'#ccfbf1',dem:'High',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:65,elig:'Science (PCB).',exam:'Merit-based · TNGASA',fee:'₹5K–₹40K/yr Govt · ₹30K–₹80K/yr Pvt',desc:'Biological sciences for pharma R&D and healthcare. MSc/PhD leads to strong research careers. CSIR, ICMR and biotech companies hire.',jobs:['Lab Technician','QC Analyst','Research Associate','Clinical Research Asst','Biotech R&D','Pharmaceutical Rep'],where:['Pharma companies','Research labs CSIR ICMR','Biotech firms','Hospitals (lab)','Food companies'],subs:['Cell Biology','Genetics','Microbiology','Biochemistry','Lab Techniques','Molecular Biology','Industrial Biotech']},
+{id:'bsc-nutr',n:'BSc Nutrition & Dietetics / Food Science',ab:'BSc Nutrition',stream:'sci',ic:'🥗',ibg:'#ccfbf1',dem:'High',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:67,elig:'Science (PCB).',exam:'Merit-based',fee:'₹5K–₹40K/yr',desc:'Clinical dietetics, food science and public health nutrition. Growing demand in hospitals, fitness industry and FSSAI govt body.',jobs:['Clinical Dietitian','Nutritionist','Food Safety Officer FSSAI','R&D Food Scientist','Wellness Coach','Public Health Nutritionist'],where:['Hospitals','FMCG companies','Fitness centres','FSSAI govt body','Schools','Public health orgs'],subs:['Human Nutrition','Food Chemistry','Clinical Dietetics','Food Safety & FSSAI','Biochemistry','Public Health Nutrition']},
+{id:'bpharm',n:'B.Pharm — Bachelor of Pharmacy',ab:'B.Pharm',stream:'sci',ic:'💊',ibg:'#ccfbf1',dem:'High',dur:'4 yrs',sal:'₹3–8 LPA',sp:72,elig:'Science (PCB). NEET NOT required for B.Pharm.',exam:'TN Pharmacy Merit Counselling',fee:'₹20K–₹1.2L/yr',desc:'Pharmacy practice, drug development and clinical pharmacology. Drug Inspector (Govt) is a top career. Retail pharmacy ownership is common entrepreneur route.',jobs:['Pharmacist','Drug Inspector Govt','QC Analyst Pharma','Medical Representative','Pharma R&D','Hospital Pharmacist'],where:['Hospitals','Retail pharmacy','Sun Pharma Cipla Biocon','Govt Drug Control Dept','Research Labs'],subs:['Pharmaceutics','Pharmacology','Pharmaceutical Chemistry','Pharmacognosy','Drug Analysis','Clinical Pharmacy','Regulatory Affairs']},
+{id:'bsc-math',n:'BSc Mathematics / Statistics',ab:'BSc Maths',stream:'sci',ic:'🔢',ibg:'#ccfbf1',dem:'High',dur:'3 yrs',sal:'₹3–8 LPA',sp:72,elig:'Science (PCM).',exam:'Merit-based · TNGASA',fee:'₹2K–₹20K/yr Govt · ₹25K–₹60K/yr Pvt',desc:'Pure mathematics or statistics for data science, actuarial science, research and teaching. Strong TNPSC/UPSC foundation. MSc opens top research careers.',jobs:['Data Analyst','Actuary (after exams)','Statistician','Maths Teacher','Research Analyst','Operations Research'],where:['Insurance companies','Banks','IT companies (data)','Research institutes','Govt statistical services','Teaching'],subs:['Calculus','Algebra','Real Analysis','Statistics','Probability','Numerical Methods','Operations Research']},
+{id:'bsc-phys',n:'BSc Physics / Chemistry / Biology',ab:'BSc PCB/PCM',stream:'sci',ic:'⚗️',ibg:'#ccfbf1',dem:'Medium',dur:'3 yrs',sal:'₹2.5–5 LPA',sp:60,elig:'Science (PCM/PCB).',exam:'Merit-based · TNGASA',fee:'₹2K–₹20K/yr Govt · ₹20K–₹50K/yr Pvt',desc:'Pure science foundation. Most pursue MSc/PG. Teaching, TNPSC Science Officer, CSIR research and competitive exam preparation are common pathways.',jobs:['Science Teacher','Lab Technician','TNPSC Science Officer','Research Assistant','Quality Analyst'],where:['Schools','Research labs','Quality control','Govt scientific services','Teaching'],subs:['Core Physics/Chemistry/Biology','Lab Practicals','Research Methodology','Mathematics']},
+{id:'bcom',n:'BCom — Bachelor of Commerce',ab:'BCom',stream:'com',ic:'📊',ibg:'#fef3c7',dem:'Very High',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:78,elig:'Commerce or any 12th stream.',exam:'Merit-based · TNGASA for Govt',fee:'₹2K–₹8K/yr Govt · ₹20K–₹75K/yr Pvt',desc:'Accounting, finance and business foundation. Most pursue CA/CMA alongside BCom. Strong banking and corporate job scope. Gateway to MBA.',jobs:['Accountant','Audit Associate','Banking Officer','Tax Consultant','Financial Analyst','Business Analyst'],where:['CA firms','Banks','Corporate finance depts','Tax consultancies','Govt finance depts'],subs:['Financial Accounting','Business Law','Income Tax','Cost Accounting','Auditing','Financial Management','Corporate Accounting']},
+{id:'bcom-ca',n:'BCom + CA / CMA (Integrated Path)',ab:'BCom + CA/CMA',stream:'com',ic:'🏆',ibg:'#fef3c7',dem:'Very High',dur:'3+3 yrs',sal:'₹5–20 LPA CA · ₹4–15 LPA CMA',sp:92,elig:'Commerce background preferred. Any stream eligible.',exam:'Merit BCom + ICAI Foundation exam for CA',fee:'₹5K–₹50K/yr college + ICAI/ICMAI exam fees',desc:"Chartered Accountancy is India's most prestigious finance qualification. Hard (pass rate ~10–15%) but highly rewarding — ₹10–30 LPA starting salary. Pursue alongside BCom.",jobs:['Chartered Accountant','CFO (career path)','Tax Consultant','Statutory Auditor','Finance Manager','Investment Adviser'],where:['Big 4 firms KPMG Deloitte PwC EY','Banks','Corporate finance','Govt CAG office','Own CA practice'],subs:['Financial Reporting','Direct & Indirect Tax','Audit & Assurance','Corporate Law','Financial Management','Strategic Cost Management']},
+{id:'bba',n:'BBA — Bachelor of Business Administration',ab:'BBA',stream:'com',ic:'💼',ibg:'#fef3c7',dem:'High',dur:'3 yrs',sal:'₹3–8 LPA',sp:75,elig:'Any 12th stream.',exam:'Merit or entrance (CUET / college-specific)',fee:'₹20K–₹1.5L/yr',desc:'Management education foundation. Best MBA preparation. Strong for marketing, HR, operations and entrepreneurship. Open to ALL streams.',jobs:['Management Trainee','Marketing Executive','HR Executive','Business Development Exec','Operations Manager','Entrepreneur'],where:['FMCG companies','Banks','IT companies business roles','Startups','Consulting firms'],subs:['Management Principles','Marketing','HR Management','Finance Basics','Business Law','Operations','Entrepreneurship']},
+{id:'cs-course',n:'CS — Company Secretary (ICSI)',ab:'CS (ICSI)',stream:'com',ic:'📋',ibg:'#fef3c7',dem:'High',dur:'3 levels over 3–5 yrs',sal:'₹4–15 LPA',sp:78,elig:'Any 12th stream.',exam:'ICSI exams: Foundation → Executive → Professional',fee:'₹5K–₹15K ICSI registration + study costs',desc:'Corporate governance specialist. Manages board meetings, regulatory filings and compliance. Very under-explored in Tamil Nadu — high value career.',jobs:['Company Secretary','Compliance Officer','Corporate Governance Specialist','Legal Manager','Secretarial Auditor'],where:['Listed companies','MNCs','Law firms','Govt PSUs','Corporate compliance departments'],subs:['Company Law','Securities Law','Corporate Governance','Tax','Secretarial Practice','Compliance Management']},
+{id:'ballb',n:'BA LLB — 5-Year Integrated Law',ab:'BA LLB (5yr)',stream:'law',ic:'⚖️',ibg:'#fee2e2',dem:'High',dur:'5 yrs',sal:'₹3–15 LPA',sp:78,elig:'Any 12th stream. Min 45–50%.',exam:'CLAT (NLUs) · TNLCET (TN colleges) · CUET',fee:'₹15K–₹2L/yr',desc:'Combined BA + Law degree. Most popular law programme. Every legal career path — advocacy, judiciary, corporate law, govt legal service. TNDALU has 42 affiliated law colleges in TN.',jobs:['Advocate High Court/District','Govt Lawyer','Corporate Legal Counsel','Judge (after TNPSC/UPSC)','Legal Adviser','Law Researcher'],where:['Law firms','Corporate legal depts','Govt legal services','Judiciary via exams','NGOs human rights','LPOs Legal Process Outsourcing'],subs:['Constitutional Law','Contract Law','Criminal Law','Family Law','Labour Law','Evidence Law','Property Law','Moot Court']},
+{id:'bbllb',n:'BBA LLB — Business Law (5 Years)',ab:'BBA LLB (5yr)',stream:'law',ic:'🏢',ibg:'#fee2e2',dem:'High',dur:'5 yrs',sal:'₹4–18 LPA',sp:80,elig:'Any 12th stream.',exam:'CLAT · TNLCET · CUET',fee:'₹25K–₹3L/yr',desc:'Business management + law combination. Best for corporate law, M&A, intellectual property and international business law. Strong MNC and investment banking legal team demand.',jobs:['Corporate Lawyer','M&A Legal Adviser','IP Attorney','International Trade Lawyer','Compliance Officer','Legal Consultant'],where:['Big law firms','MNC legal depts','Investment banks legal','Govt legal services','International arbitration'],subs:['Business Law','Company Law','Securities Law','Contract Law','IP Law','International Trade Law','Corporate Governance']},
+{id:'llb3',n:'LLB — 3-Year Law (After Any Degree)',ab:'LLB (3yr)',stream:'law',ic:'📜',ibg:'#fee2e2',dem:'High',dur:'3 yrs after UG',sal:'₹3–12 LPA',sp:75,elig:'Any UG degree BCom/BA/BSc/BE. Min 45%.',exam:'CLAT PG · TNLCET · merit',fee:'₹10K–₹1.5L/yr',desc:"LLB after any graduation. Engineers get Patent Law, science graduates get IP law, commerce graduates get corporate law. Many successful lawyers are career changers.",jobs:['Advocate','Patent Attorney (Science/Engg + LLB)','IP Lawyer','Govt Legal Officer','Corporate Counsel'],where:['Law firms','Patent firms','Corporate legal','Govt legal services','Courts'],subs:['Contract Law','Criminal Law','Evidence Law','Family Law','Property Law','Labour Law','Tax Law']},
+{id:'bsc-ag',n:'BSc Agriculture — TNAU',ab:'BSc Agriculture',stream:'agri',ic:'🌾',ibg:'#dcfce7',dem:'High',dur:'4 yrs',sal:'₹3–10 LPA',sp:75,elig:'Science (PCB/PCM). Min 50%.',exam:'TNAU Entrance Exam — separate exam at tnauentrance.net',fee:'₹15K–₹40K/yr TNAU Govt · ₹50K–₹1.5L/yr Pvt Ag',desc:"India's top agricultural university system in TN. Strong govt job pipeline — Agricultural Officer (TNPSC), NABARD, FCI, ICAR. Tamil Nadu has massive agri economy.",jobs:['Agricultural Officer TNPSC','Horticulture Officer','NABARD Officer','FCI Officer','Agri Researcher','Farm Manager','Agri-Input Sales'],where:['TN Govt Agriculture Dept','NABARD','FCI','Seed companies','Fertiliser companies','ICAR Research','Agri export firms'],subs:['Agronomy','Soil Science','Crop Physiology','Plant Breeding','Agricultural Economics','Entomology','Plant Pathology','Farm Machinery']},
+{id:'bsc-hort',n:'BSc Horticulture',ab:'BSc Horticulture',stream:'agri',ic:'🌺',ibg:'#dcfce7',dem:'High',dur:'4 yrs',sal:'₹3–8 LPA',sp:70,elig:'Science (PCB).',exam:'TNAU Entrance',fee:'₹15K–₹40K/yr',desc:'Fruits, vegetables, flowers, landscaping and post-harvest technology. Export horticulture and floriculture are growing niche sectors in Tamil Nadu.',jobs:['Horticulture Officer','Floriculture Manager','Landscape Designer','Post-Harvest Technologist','Agri-Export Specialist'],where:['TN Horticulture Dept','Export companies','Supermarkets fresh produce','Hotel chains landscaping','Research Institutes'],subs:['Fruit Science','Vegetable Science','Floriculture','Post-Harvest Technology','Landscaping','Protected Cultivation']},
+{id:'bsc-fish',n:'BSc Fisheries Science — TNFU',ab:'BSc Fisheries',stream:'agri',ic:'🐟',ibg:'#dcfce7',dem:'Medium',dur:'4 yrs',sal:'₹3–8 LPA',sp:68,elig:'Science (PCB).',exam:'TNFU Entrance — Tamil Nadu Fisheries University',fee:'₹15K–₹40K/yr',desc:'TN coastal economy makes fisheries a strong niche. Aquaculture, marine biology, fish processing and government fisheries department careers.',jobs:['Fisheries Officer','Aquaculture Scientist','MPEDA Officer','Marine Biologist','Fish Processing Manager','Fisheries Inspector'],where:['TN Fisheries Dept','MPEDA','Aquaculture farms','Fish processing firms','ICAR-CIFE Research','Coastal NGOs'],subs:['Aquaculture','Fisheries Biology','Fish Processing','Oceanography','Fisheries Economics','Marine Ecology']},
+{id:'bsc-forest',n:'BSc Forestry',ab:'BSc Forestry',stream:'agri',ic:'🌳',ibg:'#dcfce7',dem:'Medium',dur:'4 yrs',sal:'₹3–8 LPA',sp:65,elig:'Science (PCB).',exam:'Forest College Entrance — Mettupalayam TN',fee:'₹15K–₹40K/yr',desc:'Forest management, wildlife conservation and climate action. UPSC IFoS (Indian Forest Service) is the most prestigious career path.',jobs:['Forest Officer IFoS via UPSC','Range Forest Officer TNPSC','Wildlife Biologist','Environmental Consultant','Carbon Credit Analyst'],where:['TN Forest Dept','UPSC IFoS','Wildlife sanctuaries','Environment NGOs','National Parks'],subs:['Silviculture','Forest Management','Wildlife Biology','Forest Laws','Remote Sensing','Timber Technology']},
+{id:'barch',n:'B.Arch — Bachelor of Architecture',ab:'B.Arch',stream:'design',ic:'🏗️',ibg:'#ffe4e6',dem:'High',dur:'5 yrs',sal:'₹3.5–12 LPA',sp:78,elig:'Science (PCM). Min 50%. Maths compulsory.',exam:'JEE Paper 2 for central · NATA mandatory for private Arch colleges',fee:'₹30K–₹2.5L/yr',desc:'Design of buildings, urban spaces and infrastructure. TN real estate and infrastructure boom creates strong demand. Govt PWD, CMDA, heritage conservation all recruit.',jobs:['Architect','Urban Planner','Interior Architect','Heritage Conservation Specialist','BIM Specialist','Landscape Architect'],where:['Architecture firms','Govt PWD CMDA','Real estate developers','L&T Construction','Interior design studios'],subs:['Architectural Design','Building Construction','Structural Analysis','Urban Design','Building Services','History of Architecture','CAD/BIM']},
+{id:'bdes',n:'B.Des — Bachelor of Design',ab:'B.Des',stream:'design',ic:'✏️',ibg:'#ffe4e6',dem:'High',dur:'4 yrs',sal:'₹4–15 LPA',sp:80,elig:'Any 12th stream.',exam:'NID DAT · UCEED · CEED · Institution-specific entrance',fee:'₹50K–₹3L/yr',desc:'Industrial design, graphic design, UI/UX, product design. Top colleges: NID Ahmedabad, MIT Design, Pearl Academy. Strong tech company demand for UI/UX designers.',jobs:['UI/UX Designer','Product Designer','Graphic Designer','Industrial Designer','Brand Designer','Packaging Designer'],where:['Tech companies Google Amazon Zoho Freshworks','Ad agencies','Product companies','Packaging firms','Auto companies'],subs:['Design Fundamentals','Human-Computer Interaction','Typography','Design Research','Prototyping','Material Studies']},
+{id:'fashion',n:'B.Des Fashion Design / B.FTech',ab:'Fashion Design',stream:'design',ic:'👗',ibg:'#ffe4e6',dem:'High',dur:'4 yrs',sal:'₹3–10 LPA',sp:72,elig:'Any 12th stream. Portfolio/entrance.',exam:'NIFT Entrance · FDDI · Institution-specific',fee:'₹50K–₹2.5L/yr',desc:"Fashion design, textile design and merchandising. TN is India's textile hub — strong placement in Tirupur garment companies, fashion brands and export houses.",jobs:['Fashion Designer','Textile Designer','Merchandiser','Fashion Stylist','Costume Designer Film','Export Buyer'],where:['NIFT Delhi Mumbai Chennai','Fashion brands Zara H&M','Textile companies Tirupur','Film industry costume','Export houses'],subs:['Apparel Design','Textile Science','Pattern Making','Fashion Merchandising','Fashion Communication','CAD for Fashion']},
+{id:'interior',n:'B.Des Interior Design',ab:'Interior Design',stream:'design',ic:'🛋️',ibg:'#ffe4e6',dem:'High',dur:'3–4 yrs',sal:'₹3–10 LPA',sp:73,elig:'Any 12th stream.',exam:'Portfolio · NATA partial · Institution entrance',fee:'₹40K–₹2L/yr',desc:'Residential, commercial and hospitality interior design. Real estate boom and corporate office fit-outs driving demand. Film/TV set design also growing.',jobs:['Interior Designer','Space Planner','Visual Merchandiser','Furniture Designer','Set Designer Film/TV','Decor Consultant'],where:['Interior design studios','Real estate firms','Hotels','Retail brands','Architecture firms','Film TV production'],subs:['Space Planning','Material Science','Lighting Design','AutoCAD SketchUp','Furniture Design','Construction Details']},
+{id:'animation',n:'BSc Visual Communication / B.Des Animation',ab:'Animation & VFX',stream:'media',ic:'🎨',ibg:'#ffedd5',dem:'Very High',dur:'3–4 yrs',sal:'₹3–12 LPA',sp:82,elig:'Any 12th stream.',exam:'Portfolio · entrance · merit',fee:'₹30K–₹2.5L/yr',desc:'Animation, VFX, graphic design and digital art. OTT explosion, gaming and advertising creating massive demand. High-growth creative career in Tamil Nadu.',jobs:['Animator','VFX Artist','3D Modeller','Motion Graphics Designer','Game Designer','UI Designer','Graphic Designer'],where:['Gaming companies','VFX studios Makuta Prime Focus','Ad agencies','Film VFX','OTT tech teams','Animation studios'],subs:['2D/3D Animation','VFX','Motion Graphics','Game Design','Character Design','Storyboarding','Digital Painting']},
+{id:'bhm',n:'BHM — Bachelor of Hotel Management',ab:'BHM',stream:'hotel',ic:'🏨',ibg:'#e0f2fe',dem:'High',dur:'3–4 yrs',sal:'₹3–10 LPA · International ₹8–25 LPA',sp:78,elig:'Any 12th stream. Min 50%.',exam:'NCHMCT JEE for NHMIs · Merit for TN Catering Technology colleges',fee:'₹40K–₹3L/yr',desc:'Hotel operations, F&B, housekeeping, front office and hospitality management. Strong global placement — 5-star hotels, cruise lines, airlines. Gulf countries hire in large numbers.',jobs:['Hotel Manager','F&B Manager','Executive Chef','Front Office Manager','Revenue Manager','Event Manager','Cruise Hospitality'],where:['Taj ITC Hyatt Marriott','Cruise lines','Airlines inflight catering','Event management companies','Food & Beverage chains'],subs:['Food Production','Front Office Operations','Housekeeping','F&B Service','Hospitality Finance','Event Management','Food Safety HACCP']},
+{id:'bct',n:'BSc Catering Technology & Hotel Mgmt',ab:'Catering Technology',stream:'hotel',ic:'👨‍🍳',ibg:'#e0f2fe',dem:'High',dur:'3 yrs',sal:'₹2.5–8 LPA',sp:72,elig:'Any 12th stream.',exam:'Merit · TN Catering Technology college entrance',fee:'₹20K–₹1.5L/yr',desc:'Practical cooking-focused hospitality. TN has many catering technology colleges. IRCTC, hospital catering, airline food services and restaurant chains hire.',jobs:['Executive Chef','Catering Manager','Restaurant Manager','Kitchen Manager','Food Technologist'],where:['5-star hotels','Catering companies','Airlines','Hospitals diet kitchen','Railways IRCTC'],subs:['Indian Continental Oriental Cuisine','Food Production','Bakery Confectionery','Kitchen Management','Nutrition','Catering Laws']},
+{id:'tourism',n:'BA Tourism & Travel Management',ab:'BA Tourism',stream:'hotel',ic:'✈️',ibg:'#e0f2fe',dem:'Medium',dur:'3 yrs',sal:'₹2.5–6 LPA',sp:65,elig:'Any 12th stream.',exam:'Merit-based',fee:'₹10K–₹80K/yr',desc:'Tourism management, travel agency operations and sustainable tourism. India tourism growing rapidly. IATA air ticketing certification adds strong value.',jobs:['Travel Agent','Tour Operator','Tour Guide','Destination Manager','Airlines Ground Staff','Tourism Officer Govt'],where:['Thomas Cook SOTC','Airlines ground staff','Tourism Corporations','Hotels tour desk','Govt Tourism Dept'],subs:['Tourism Management','Travel Agency Operations','Geography of Tourism','Air Ticketing IATA','Tour Planning','Heritage Tourism']},
+{id:'bmc',n:'BA Mass Communication & Journalism',ab:'BA Mass Comm',stream:'media',ic:'📰',ibg:'#ffedd5',dem:'High',dur:'3 yrs',sal:'₹2.5–8 LPA',sp:72,elig:'Any 12th stream.',exam:'Merit-based · CUET · institution-specific',fee:'₹15K–₹1.5L/yr',desc:'Journalism, digital media, broadcasting and PR. OTT boom and digital transformation creating massive demand. Tamil Nadu has strong media industry.',jobs:['Journalist Reporter','TV Anchor News Producer','Digital Content Creator','PR Manager','Social Media Manager','Scriptwriter'],where:['Sun TV Vijay TV','The Hindu Times of India','Digital news portals','PR agencies','Corporate communications','OTT platforms'],subs:['Print Journalism','Broadcast Journalism','Digital Media','Photography','Videography','PR & Corporate Comm','Media Laws Ethics']},
+{id:'bfilm',n:'BA Film, TV & Cinema Studies',ab:'BA Film & TV',stream:'media',ic:'🎬',ibg:'#ffedd5',dem:'High',dur:'3–4 yrs',sal:'₹3–15 LPA',sp:73,elig:'Any 12th stream.',exam:'Portfolio · Entrance FTII SRM Film School',fee:'₹30K–₹3L/yr',desc:"Filmmaking, direction, screenplay, editing. Kollywood (Tamil film industry — India's 2nd biggest) plus growing OTT sector create strong demand.",jobs:['Film Director AD','Screenwriter','Video Editor','DOP Cinematographer','Content Creator OTT','Production Designer'],where:['Kollywood Tamil film industry','OTT platforms Netflix Sony Zee5','Ad production','Corporate video','Digital agencies'],subs:['Film Theory','Direction','Cinematography','Editing','Sound Design','Production Management','Screenplay Writing']},
+{id:'bpa-music',n:'BPA Music / BA Music',ab:'BPA Music',stream:'media',ic:'🎵',ibg:'#ffedd5',dem:'Medium',dur:'3 yrs',sal:'₹2.5–8 LPA',sp:60,elig:'Any 12th stream. Musical aptitude/audition.',exam:'Audition / merit',fee:'₹5K–₹60K/yr',desc:'Carnatic, Hindustani or Western music. Career in music performance, film scoring, teaching, music therapy and streaming platforms.',jobs:['Music Teacher','Film Score Composer','Music Producer','Music Therapist','Cultural Programme Artist','Playback Singer competitive'],where:['Schools & music academies','Film industry music dept','Private music studios','Cultural organisations','Music streaming companies'],subs:['Carnatic Hindustani Theory','Vocal & Instrumental Training','Music History','Composition','Notation','Performance Practice']},
+{id:'dip-civil',n:'Diploma Civil Engineering (Polytechnic)',ab:'Diploma Civil',stream:'poly',ic:'🏗️',ibg:'#f1f5f9',dem:'High',dur:'3 yrs',sal:'₹2–5 LPA',sp:70,elig:'10th pass 50%. Also directly after 12th.',exam:'TNEA Polytechnic Counselling — tndte.gov.in',fee:'₹5K–₹20K/yr Govt · ₹20K–₹60K/yr Pvt',desc:'Civil construction, surveying and site supervision. Lateral entry to BE/Civil 2nd year available after diploma. TN PWD, NHAI and construction firms hire.',jobs:['Site Supervisor','Draftsman','TNPSC Technical Asst','Construction Supervisor','Govt PWD CMDA Technician'],where:['Construction companies','Govt PWD','NHAI','Real estate firms','Survey offices'],subs:['Building Construction','Engineering Drawing','Surveying','Soil Mechanics','Concrete Technology','Roads & Bridges']},
+{id:'dip-mech',n:'Diploma Mechanical Engineering (Polytechnic)',ab:'Diploma Mech',stream:'poly',ic:'⚙️',ibg:'#f1f5f9',dem:'High',dur:'3 yrs',sal:'₹2–5 LPA',sp:70,elig:'10th pass.',exam:'TNEA Polytechnic Counselling',fee:'₹5K–₹20K/yr Govt',desc:'Mechanical systems, manufacturing and automobile. Strong demand in TN auto industry. Lateral entry to BE/Mech 2nd year.',jobs:['Auto Mechanic Supervisor','Production Technician','CNC Operator','Factory Supervisor','Maintenance Engineer'],where:['TVS Ashok Leyland','Manufacturing units','Auto workshops','Govt PSU technical roles'],subs:['Engineering Mechanics','Manufacturing Technology','CAD','Thermal Engineering','Machine Elements','Automobile Engineering']},
+{id:'dip-cse',n:'Diploma CSE / IT (Polytechnic)',ab:'Diploma CSE',stream:'poly',ic:'💻',ibg:'#f1f5f9',dem:'Very High',dur:'3 yrs',sal:'₹2–5 LPA',sp:78,elig:'10th pass.',exam:'TNEA Polytechnic Counselling',fee:'₹5K–₹30K/yr Govt',desc:'Computer programming and software diploma. Lateral entry to BE/CSE 2nd year. Govt Polytechnic is nearly free — very cost-effective path to engineering degree.',jobs:['Programmer','IT Support','Web Developer','Database Operator','Network Technician','TNPSC Computer Asst'],where:['IT support companies','Banks','Government IT depts','BPO data entry'],subs:['C Programming','Java','Web Development','Database','Networking','OS','Software Development']},
+{id:'iti',n:'ITI Trade Courses — Electrician, Fitter, Welder, COPA',ab:'ITI Trades',stream:'poly',ic:'🔧',ibg:'#f1f5f9',dem:'High',dur:'1–2 yrs',sal:'₹1.5–4 LPA',sp:65,elig:'10th pass. Some trades allow 8th pass.',exam:'TN ITI Counselling — tnschools.gov.in',fee:'FREE Govt ITI · ₹5K–₹15K/yr Pvt',desc:'Skilled trade courses — fastest path to employment. Govt ITI is FREE. Electrician, fitter, welder, COPA, motor mechanic, turner. Railways, TANGEDCO and PSUs recruit.',jobs:['Electrician','Fitter industrial','Welder','Computer Operator COPA','Motor Vehicle Mechanic','Turner lathe','Wireman'],where:['Manufacturing factories','Power utilities TANGEDCO','Auto workshops','Govt PSUs','Railways','Shipyards'],subs:['Trade-specific theory & practical','Workshop Calculation','Engineering Drawing','Social Studies','Employability Skills']},
+];
+
+const streamCfg=[
+  {id:'',label:'All Courses',emoji:'📋',col:'#2563eb'},
+  {id:'arts',label:'Arts & Humanities',emoji:'🎭',col:'#7c3aed'},
+  {id:'sci',label:'Science / BSc / BCA',emoji:'🔬',col:'#0d9488'},
+  {id:'com',label:'Commerce & Business',emoji:'💼',col:'#d97706'},
+  {id:'law',label:'Law',emoji:'⚖️',col:'#dc2626'},
+  {id:'agri',label:'Agriculture',emoji:'🌾',col:'#16a34a'},
+  {id:'design',label:'Architecture & Design',emoji:'🎨',col:'#e11d48'},
+  {id:'hotel',label:'Hotel & Tourism',emoji:'🏨',col:'#0369a1'},
+  {id:'media',label:'Media & Performing Arts',emoji:'📸',col:'#c2410c'},
+  {id:'poly',label:'Polytechnic & ITI',emoji:'🔧',col:'#374151'},
+  {id:'edu',label:'Education / B.Ed',emoji:'📚',col:'#0891b2'},
+];
+const demC={'Very High':'#7c3aed','High':'#2563eb','Medium':'#d97706'};
+
+const sNav=document.getElementById('streamNav');
+if(sNav){
+  streamCfg.forEach(s=>{
+    const cnt=s.id?courses.filter(c=>c.stream===s.id).length:courses.length;
+    const b=document.createElement('button');
+    b.className='snb'+(s.id===''?' active':'');
+    if(s.id===''){b.style.background=s.col;b.style.borderColor=s.col;b.style.color='#fff';}
+    b.innerHTML=`${s.emoji} ${s.label} <span class="cnt">${cnt}</span>`;
+    b.onclick=()=>{
+      document.querySelectorAll('.snb').forEach(x=>{x.classList.remove('active');x.style.background='';x.style.borderColor='';x.style.color='';});
+      b.classList.add('active');b.style.background=s.col;b.style.borderColor=s.col;b.style.color='#fff';
+      document.getElementById('cStream').value=s.id;filterCourses();
+    };
+    sNav.appendChild(b);
+  });
+}
+
+function buildCC(c){
+  return `<div class="cc"><div class="cc-top"><div class="cc-r1"><div class="cc-ic" style="background:${c.ibg}">${c.ic}</div>
+    <div><div class="cc-nm">${c.n}</div><div class="cc-ab" style="color:${demC[c.dem]||'var(--g500)'}">${c.ab}</div></div></div>
+    <div class="badges">
+      <span class="badge" style="background:var(--b100);color:var(--b800)">⏱ ${c.dur}</span>
+      <span class="badge" style="background:${demC[c.dem]}22;color:${demC[c.dem]}">${c.dem} Demand</span>
+      <span class="badge" style="background:var(--glt);color:var(--gdk)">💰 ${c.sal.split('·')[0].trim()}</span>
+    </div>
+    <div class="cc-desc">${c.desc}</div></div>
+    <div class="divr"></div>
+    <div class="cc-jobs"><div class="jlbl">Job Roles</div><div class="jchips">${c.jobs.map(j=>`<span class="jc">${j}</span>`).join('')}</div></div>
+    <div style="padding:0 15px 10px"><div class="jlbl">Where You Work</div><div class="wchips">${c.where.map(w=>`<span class="wc">${w}</span>`).join('')}</div></div>
+    <button class="cc-toggle" onclick="tog('${c.id}',this)">▼ Admission · Subjects · Fee</button>
+    <div class="cc-extra" id="ex-${c.id}">
+      <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:4px">Eligibility</div>
+      <div style="font-size:12.5px;color:var(--b800);margin-bottom:8px;font-weight:600">✅ ${c.elig}</div>
+      <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:4px">Entrance / Admission</div>
+      <div style="font-size:12.5px;color:var(--b800);margin-bottom:8px;font-weight:600">🎯 ${c.exam}</div>
+      <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:4px">Fee (Approx)</div>
+      <div style="font-size:12.5px;color:var(--gdk);font-weight:700;margin-bottom:8px">💰 ${c.fee}</div>
+      <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:4px">Core Subjects</div>
+      <div class="sub-grid">${c.subs.map(s=>`<div class="sub-item">${s}</div>`).join('')}</div>
+    </div></div>`;
+}
+function tog(id,btn){const el=document.getElementById('ex-'+id);const o=el.classList.toggle('open');btn.textContent=o?'▲ Hide Details':'▼ Admission · Subjects · Fee';}
+function filterCourses(){
+  const q=document.getElementById('cSrch').value.toLowerCase();
+  const st=document.getElementById('cStream').value;
+  const d=document.getElementById('cDem').value;
+  const r=courses.filter(c=>(!q||c.n.toLowerCase().includes(q)||c.jobs.join(' ').toLowerCase().includes(q)||c.desc.toLowerCase().includes(q)||c.ab.toLowerCase().includes(q))&&(!st||c.stream===st)&&(!d||c.dem===d));
+  const w=document.getElementById('coursesWrap');
+  if(w) w.innerHTML=r.length?r.map(buildCC).join(''):'<div class="no-res">🔍 No courses match.</div>';
+  const cnt=document.getElementById('cCnt');
+  if(cnt) cnt.textContent=`${r.length} of ${courses.length} courses`;
+}
+filterCourses();
+['cmp1','cmp2'].forEach(id=>{const sel=document.getElementById(id);if(sel) courses.forEach(c=>{const o=document.createElement('option');o.value=c.id;o.textContent=c.n.substring(0,45);sel.appendChild(o);});});
+function renderCmp(){
+  const a=courses.find(c=>c.id===document.getElementById('cmp1').value);
+  const b=courses.find(c=>c.id===document.getElementById('cmp2').value);
+  const el=document.getElementById('cmpResult');
+  if(!a||!b){if(el)el.innerHTML='<div style="text-align:center;padding:40px;color:var(--g400)">⚖️<br/><br/>Select two courses above.</div>';return;}
+  if(el) el.innerHTML=`<table style="width:100%;border-collapse:collapse;border-radius:var(--rl);overflow:hidden;box-shadow:var(--shm)">
+    <thead><tr style="background:var(--b800);color:#fff"><th style="padding:11px 14px;font-family:var(--fh)">Parameter</th><th style="padding:11px 14px;text-align:center">${a.ab}</th><th style="padding:11px 14px;text-align:center">${b.ab}</th></tr></thead>
+    <tbody>
+    <tr style="background:var(--b20)"><td style="padding:10px 14px;font-weight:600">Full Name</td><td style="font-size:12px;text-align:center">${a.n}</td><td style="font-size:12px;text-align:center">${b.n}</td></tr>
+    <tr><td style="padding:10px 14px;font-weight:600">Duration</td><td style="text-align:center">${a.dur}</td><td style="text-align:center">${b.dur}</td></tr>
+    <tr style="background:var(--b20)"><td style="padding:10px 14px;font-weight:600">Demand</td><td style="text-align:center;font-weight:700;color:${demC[a.dem]}">${a.dem}</td><td style="text-align:center;font-weight:700;color:${demC[b.dem]}">${b.dem}</td></tr>
+    <tr><td style="padding:10px 14px;font-weight:600">Starting Salary</td><td style="text-align:center;font-weight:700;color:var(--green)">${a.sal.split('·')[0]}</td><td style="text-align:center;font-weight:700;color:var(--green)">${b.sal.split('·')[0]}</td></tr>
+    <tr style="background:var(--b20)"><td style="padding:10px 14px;font-weight:600">Fee Range</td><td style="font-size:12px;text-align:center">${a.fee}</td><td style="font-size:12px;text-align:center">${b.fee}</td></tr>
+    <tr><td style="padding:10px 14px;font-weight:600">Eligibility</td><td style="font-size:12px">${a.elig}</td><td style="font-size:12px">${b.elig}</td></tr>
+    <tr style="background:var(--b20)"><td style="padding:10px 14px;font-weight:600">Entrance</td><td style="font-size:12px">${a.exam}</td><td style="font-size:12px">${b.exam}</td></tr>
+    <tr><td style="padding:10px 14px;font-weight:600">Job Roles</td><td style="font-size:11px">${a.jobs.join(' · ')}</td><td style="font-size:11px">${b.jobs.join(' · ')}</td></tr>
+    </tbody></table>`;
+}
+
+</script>
+
+<script>
+
+// ── COLLEGES ─────────────────────────────────────────────────────────────────
+const colleges=[
+{n:'Presidency College (Autonomous)',c:'Chennai',d:'Chennai',t:'Govt',cr:['BA English','BA History','BA Economics','BSc Maths','BSc Physics','BCom','BCA','BSc CS'],f:'~₹2K–₹8K/yr',url:'https://presidency.unom.ac.in',note:"India's 2nd oldest college (1840). Premier govt autonomous. Top TNGASA cutoffs for Arts & Science."},
+{n:"Queen Mary's College (Women, Autonomous)",c:'Chennai',d:'Chennai',t:'Govt',cr:['BA','BCom','BSc','BCA','BSc Home Science'],f:'~₹2K–₹8K/yr',url:'https://queenmaryscollege.edu.in',note:"Premier women's autonomous govt college Chennai (1914). Very high TNGASA cutoff."},
+{n:'Stella Maris College (Autonomous) — Women',c:'Nungambakkam Chennai',d:'Chennai',t:'Aided',cr:['BA','BCom','BSc','BCA','BSc CS','BSc Nutrition','BSc Visual Comm'],f:'~₹15K–₹40K/yr',url:'https://stellamariscollege.edu.in',note:'NAAC A++. Premier women\'s college Chennai. Highly competitive cutoffs.'},
+{n:'Loyola College (Autonomous)',c:'Nungambakkam Chennai',d:'Chennai',t:'Aided',cr:['BA','BCom','BSc','BCA','BSc Visual Comm','BSW'],f:'~₹15K–₹40K/yr',url:'https://loyolacollege.edu',note:'NAAC A++. Premier minority autonomous college. Excellent academics and placements.'},
+{n:'Womens Christian College (WCC)',c:'Nungambakkam Chennai',d:'Chennai',t:'Aided',cr:['BA','BCom','BSc','BCA','BSc CS'],f:'~₹15K–₹35K/yr',url:'https://wccindia.edu.in',note:"NAAC A+. Prestigious women's college Chennai. Strong academic record."},
+{n:'Madras Christian College (MCC)',c:'Tambaram Chennai',d:'Chennai',t:'Aided',cr:['BA Economics','BSc Physics','BSc Chemistry','BSc Maths','BCom','BCA','BSc Botany Zoology'],f:'~₹15K–₹40K/yr',url:'https://mcc.edu.in',note:"100+ year old institution. NAAC A++. One of India's best arts & science colleges."},
+{n:'Govt Arts College for Men (Autonomous)',c:'Nandanam Chennai',d:'Chennai',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt autonomous college Chennai. TNGASA admission. Affordable fees.'},
+{n:'Dr. Ambedkar Govt Arts College',c:'Vyasarpadi Chennai',d:'Chennai',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt autonomous college Chennai. Community-focused. TNGASA listing.'},
+{n:'NIFT Chennai',c:'Chennai',d:'Chennai',t:'Central',cr:['B.Des Fashion Design','B.Des Textile Design','B.FTech'],f:'~₹1.5L–₹2L/yr',url:'https://www.nift.ac.in/chennai',note:'National Institute of Fashion Technology. Premier fashion design. Own NIFT entrance exam.'},
+{n:'National Hotel Mgmt Institute (NCHM&CT)',c:'Chennai',d:'Chennai',t:'Central',cr:['BSc Hospitality & Hotel Administration','BHM'],f:'~₹1.5L–₹2L/yr',url:'https://nchmct.org',note:'Central Govt NCHM&CT affiliated. NCHMCT JEE entrance. Best Hotel Management in TN.'},
+{n:'Tamil Nadu Dr. Ambedkar Law University',c:'Chennai',d:'Chennai',t:'Govt',cr:['BA LLB','BBA LLB'],f:'~₹15K–₹50K/yr',url:'https://www.tndalu.ac.in',note:'State law university. 42 affiliated law colleges in TN. TNLCET admission. Strong advocacy and judiciary track.'},
+{n:'PSG College of Arts & Science',c:'Coimbatore',d:'Coimbatore',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA','BSc CS','BSc Nutrition','BSc Biotech'],f:'~₹15K–₹40K/yr',url:'https://www.psgcas.ac.in',note:'NAAC A. Premier arts & science college Coimbatore. Strong placements. Hostel ₹80K–₹1L/yr.'},
+{n:'Govt Arts College (Autonomous)',c:'Coimbatore',d:'Coimbatore',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt autonomous college Coimbatore. TNGASA admission. Affordable fees.'},
+{n:'Chikkanna Govt Arts College',c:'Tiruppur',d:'Tiruppur',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt arts college Tiruppur. TNGASA admission.'},
+{n:'Govt Arts College',c:'Ooty / Udhagamandalam',d:'Nilgiris',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt college Ooty / Nilgiris. TNGASA admission.'},
+{n:'Vellalar College for Women (Autonomous)',c:'Erode',d:'Erode',t:'Aided',cr:['BA','BCom','BSc','BCA'],f:'~₹15K–₹35K/yr',url:'https://vellalar.ac.in',note:"NAAC A+. Premier women's college Erode."},
+{n:'Govt Arts College (Autonomous)',c:'Karur',d:'Karur',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt autonomous college Karur. TNGASA.'},
+{n:'Govt Arts College (Autonomous)',c:'Salem',d:'Salem',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Premier govt autonomous college Salem. TNGASA admission.'},
+{n:'Periyar University',c:'Salem',d:'Salem',t:'Govt',cr:['BA','BCom','BSc','BCA','BBA'],f:'~₹5K–₹20K/yr',url:'https://www.periyaruniversity.ac.in',note:'State university campus. Good for BSc and BCA. University direct admission.'},
+{n:'Vivekanandha College for Women',c:'Namakkal',d:'Namakkal',t:'Aided',cr:['BA','BCom','BSc','BCA'],f:'~₹15K–₹35K/yr',url:'#',note:"NAAC A. Women's college Namakkal. TNGASA listing."},
+{n:'The American College (Autonomous)',c:'Madurai',d:'Madurai',t:'Aided',cr:['BA','BCom','BSc','BCA','BSc CS','BSc Visual Comm'],f:'~₹15K–₹40K/yr',url:'https://americancollege.edu.in',note:'NAAC A++. Historic minority autonomous college Madurai (1881). Excellent academics.'},
+{n:"Lady Doak College (Women's Autonomous)",c:'Madurai',d:'Madurai',t:'Aided',cr:['BA','BCom','BSc','BCA','IT','BCom CA'],f:'~₹15K–₹35K/yr',url:'https://www.ladydoak.ac.in',note:"NAAC A. Premier women's autonomous college Madurai. Strong alumni network."},
+{n:'Bishop Heber College (Autonomous)',c:'Tiruchirappalli',d:'Tiruchirappalli',t:'Aided',cr:['BA','BCom','BSc','BCA','BSc CS','BBA'],f:'~₹20K–₹50K/yr',url:'https://www.bhc.edu.in',note:'NAAC A+. Oldest minority college Trichy (1864). Excellent academics. Hostel ~₹24K/yr.'},
+{n:'Holy Cross College (Autonomous) — Women',c:'Tiruchirappalli',d:'Tiruchirappalli',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA','BSc Nutrition'],f:'~₹15K–₹40K/yr',url:'https://holycrosstrichy.com',note:"NAAC A+. Premier women's autonomous college Trichy."},
+{n:'Jamal Mohamed College (Autonomous)',c:'Tiruchirappalli',d:'Tiruchirappalli',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA','BSc CS'],f:'~₹15K–₹40K/yr',url:'https://jmc.edu.in',note:'NAAC A+. Premier minority autonomous college. Strong placements and sports.'},
+{n:'Govt Arts & Science College Srirangam',c:'Srirangam Trichy',d:'Tiruchirappalli',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt arts & science college Trichy. TNGASA admission.'},
+{n:'Rajah Serfoji Govt College (Autonomous)',c:'Thanjavur',d:'Thanjavur',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'https://rsgcthanjavur.ac.in',note:'Premier govt autonomous college Thanjavur. TNGASA.'},
+{n:'A Veeriya Vandayar Memorial Sri Pushpam College',c:'Thanjavur',d:'Thanjavur',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA'],f:'~₹15K–₹35K/yr',url:'https://sripushpam.ac.in',note:'NAAC A. Well-known autonomous college Thanjavur.'},
+{n:'Govt Arts & Science College Perambalur',c:'Perambalur',d:'Perambalur',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt arts & science college. TNGASA admission.'},
+{n:'Govt Arts & Science College Manapparai',c:'Manapparai Trichy',d:'Tiruchirappalli',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt college. TNGASA admission.'},
+{n:'Muthurangam Govt Arts College',c:'Vellore',d:'Vellore',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt college Vellore. TNGASA admission.'},
+{n:'Govt Thirumagal Mills College',c:'Gudiyatham',d:'Vellore',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt arts college Vellore district. TNGASA.'},
+{n:'Govt Arts & Science College Villupuram',c:'Villupuram',d:'Villupuram',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt college Villupuram. TNGASA admission.'},
+{n:'Sarah Tucker College (Autonomous) — Women',c:'Tirunelveli',d:'Tirunelveli',t:'Aided',cr:['BA','BCom','BSc','BCA'],f:'~₹15K–₹35K/yr',url:'https://sarahtuckercollege.org',note:"NAAC A. Premier women's autonomous college Tirunelveli."},
+{n:'V.O.Chidambaram College (Autonomous)',c:'Tuticorin',d:'Thoothukudi',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt autonomous college Thoothukudi.'},
+{n:'Scott Christian College (Autonomous)',c:'Nagercoil',d:'Kanyakumari',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA'],f:'~₹15K–₹35K/yr',url:'https://scottchristiancollege.com',note:'NAAC A. Historic minority autonomous college Kanyakumari.'},
+{n:'S.T. Hindu College',c:'Nagercoil',d:'Kanyakumari',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA'],f:'~₹15K–₹35K/yr',url:'https://sthinduc.ac.in',note:'NAAC A. Well-established aided college Kanyakumari district.'},
+{n:'Govt Arts College Pudukkottai',c:'Pudukkottai',d:'Pudukkottai',t:'Govt',cr:['BA','BCom','BSc'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt college Pudukkottai. TNGASA admission.'},
+{n:'Govt Arts & Science College Namakkal',c:'Namakkal',d:'Namakkal',t:'Govt',cr:['BA','BCom','BSc','BCA'],f:'~₹2K–₹8K/yr',url:'#',note:'Govt college Namakkal. TNGASA admission.'},
+{n:'Tamil Nadu Agricultural University (TNAU)',c:'Coimbatore',d:'Coimbatore',t:'Govt',cr:['BSc Agriculture','BSc Horticulture','BSc Forestry','BSc Agricultural Biotech','B.Tech Food Tech'],f:'~₹15K–₹40K/yr',url:'https://www.tnau.ac.in',note:'#1 Agricultural University TN. Separate TNAU entrance exam. Strong govt job pipeline — TNPSC Agricultural Officer.'},
+{n:'Tamil Nadu Fisheries University (TNFU)',c:'Nagapattinam',d:'Nagapattinam',t:'Govt',cr:['BSc Fisheries Science','B.Tech Food Tech Fisheries'],f:'~₹15K–₹40K/yr',url:'https://www.tnfu.ac.in',note:'Specialised fisheries university. Strong coastal career scope. Separate entrance exam.'},
+{n:'Tamil Nadu National Law School',c:'Tiruchirappalli',d:'Tiruchirappalli',t:'Govt',cr:['BA LLB Hons','BBA LLB Hons'],f:'~₹50K–₹1.5L/yr',url:'#',note:'National Law School status. Strong legal education in TN. CLAT/TNLCET admission.'},
+{n:'Govt Polytechnic Colleges (All Districts)',c:'All 38 Districts',d:'Pan TN',t:'Govt',cr:['Diploma Civil','Diploma Mechanical','Diploma CSE','Diploma ECE','Diploma EEE','Diploma Automobile'],f:'~₹5K–₹20K/yr',url:'https://www.tndte.gov.in',note:'100+ Govt Polytechnic colleges. TNEA Polytechnic counselling. Lateral entry to BE 2nd year available.'},
+{n:'ITI (Industrial Training Institutes)',c:'All Districts',d:'Pan TN',t:'Govt',cr:['ITI Electrician','ITI Fitter','ITI Welder','ITI COPA','ITI Motor Vehicle Mechanic','ITI Turner'],f:'FREE Govt ITI',url:'https://www.tamilnaduitc.com',note:'200+ ITIs across TN. Govt ITI is FREE. Railways PSUs TANGEDCO hire ITI graduates.'},
+{n:'Kongunadu Arts & Science College',c:'Coimbatore',d:'Coimbatore',t:'Aided',cr:['BA','BCom','BSc','BCA','BBA','BSc CS'],f:'~₹20K–₹50K/yr',url:'https://kongunaducollege.ac.in',note:'NAAC A. Well-known aided college Coimbatore. Bharathiar University affiliated.'},
+{n:'Govt Arts & Science College (TNGASA network)',c:'All 33 Districts',d:'Pan TN',t:'Govt',cr:['BA','BCom','BSc','BCA','BBA','BSW'],f:'~₹2K–₹8K/yr',url:'https://tngasa.in',note:'164 Govt & Aided colleges across TN under TNGASA network. Apply at tngasa.in. Application fee ₹2 only. Govt fee ₹2K–₹8K/yr.'},
+];
+
+const tC={Govt:'#16a34a',Aided:'#2563eb',Autonomous:'#7c3aed',Private:'#64748b',Deemed:'#d97706',Central:'#dc2626'};
+const tL={Govt:'Govt / Aided',Aided:'Govt Aided',Autonomous:'Autonomous',Private:'Private',Deemed:'Deemed Univ',Central:'Central Govt'};
+let colView='table';
+
+const _dSel=document.getElementById('colDist');
+if(_dSel){[...new Set(colleges.map(c=>c.d))].sort().forEach(d=>{const cnt=colleges.filter(c=>c.d===d).length;const o=document.createElement('option');o.value=d;o.textContent=d+' ('+cnt+')';_dSel.appendChild(o);});}
+
+function buildRow(c){
+  const wl=c.url&&c.url!=='#'?`<a class="vis-btn" href="${c.url}" target="_blank">🌐 Site</a>`:'<span style="font-size:11px;color:var(--g400)">N/A</span>';
+  return `<tr><td style="padding:9px 12px;min-width:200px"><div class="col-nm">${c.n}</div>${c.note?`<div class="col-note">${c.note}</div>`:''}</td>
+    <td style="padding:9px 12px"><div class="col-loc">📍 ${c.c}</div><div class="col-loc">${c.d}</div></td>
+    <td style="padding:9px 12px"><span class="tdot" style="background:${tC[c.t]||'#94a3b8'}"></span><span style="font-size:11.5px;font-weight:700;color:var(--g700)">${tL[c.t]||c.t}</span></td>
+    <td style="padding:9px 12px;max-width:220px">${c.cr.slice(0,5).map(x=>`<span class="ctag">${x}</span>`).join('')}${c.cr.length>5?`<span class="ctag">+${c.cr.length-5}</span>`:''}</td>
+    <td style="padding:9px 12px"><div class="fee-cell">${c.f}</div></td>
+    <td style="padding:9px 12px">${wl}</td></tr>`;
+}
+function buildCard(c){
+  const wl=c.url&&c.url!=='#'?`<a class="vis-btn" href="${c.url}" target="_blank">🌐 Site</a>`:'';
+  return `<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:15px;box-shadow:var(--sh);display:flex;flex-direction:column">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:7px;margin-bottom:5px">
+      <div class="col-nm" style="flex:1">${c.n}</div>
+      <span style="font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px;background:${tC[c.t]||'#94a3b8'}18;color:${tC[c.t]||'#94a3b8'};flex-shrink:0">${tL[c.t]||c.t}</span>
+    </div>
+    ${c.note?`<div class="col-note" style="margin-bottom:6px">${c.note}</div>`:''}
+    <div style="font-size:11px;color:var(--g400);margin-bottom:7px">📍 ${c.c}, ${c.d}</div>
+    <div style="margin-bottom:9px">${c.cr.map(x=>`<span class="ctag">${x}</span>`).join('')}</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-top:8px;border-top:1px solid var(--b50);margin-top:auto">
+      <span class="fee-cell">${c.f}</span>${wl}
+    </div></div>`;
+}
+function setColView(v){
+  colView=v;document.querySelectorAll('.vt-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('vt-'+v).classList.add('active');filterCol();
+}
+function filterCol(){
+  const q=document.getElementById('colSrch').value.toLowerCase();
+  const t=document.getElementById('colType').value;
+  const d=document.getElementById('colDist').value;
+  const r=colleges.filter(c=>(!q||c.n.toLowerCase().includes(q)||c.c.toLowerCase().includes(q)||c.cr.join(' ').toLowerCase().includes(q)||c.d.toLowerCase().includes(q))&&(!t||c.t===t)&&(!d||c.d===d));
+  const grid=document.getElementById('colGrid');if(!grid)return;
+  if(!r.length){grid.innerHTML='<div class="no-res">🔍 No colleges match.</div>';return;}
+  if(colView==='table'){grid.innerHTML=`<div class="col-wrap"><table class="col-tbl"><thead><tr><th>College &amp; About</th><th>City / District</th><th>Type</th><th>Courses</th><th>Fee</th><th>Website</th></tr></thead><tbody>${r.map(buildRow).join('')}</tbody></table></div>`;}
+  else{grid.innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px">${r.map(buildCard).join('')}</div>`;}
+  document.getElementById('colCnt').textContent=`${r.length} of ${colleges.length} colleges`;
+}
+filterCol();
+
+</script>
+
+<script>
+
+// ── CAREER SECTORS ─────────────────────────────────────────────────────────
+const sectors=[
+  {id:'civil',l:'🏛️ Civil Services & Govt',col:'linear-gradient(135deg,#0f2044,#1e4d9a)',
+   desc:'UPSC and TNPSC — India\'s most prestigious careers. ANY degree is eligible. Arts graduates (History, Economics, Political Science) have a natural advantage with subject alignment.',
+   roles:[{t:'IAS / IPS Officer (UPSC)',p:'₹56K–₹2.5L/mo + perks',c:'Any degree',d:'Collector, DM, SP, IG. UPSC CSE exam — India\'s hardest. 1000+ vacancies/year.'},
+          {t:'TNPSC Group 1 / Group 2',p:'₹35K–₹1.2L/mo',c:'Any degree',d:'TN Govt officer across all departments. Arts, Science, Commerce all eligible.'},
+          {t:'RBI / Bank PO / Clerk',p:'₹25K–₹80K/mo',c:'Any degree',d:'IBPS/RBI/SBI exams. Economics, Commerce preferred but all streams eligible.'},
+          {t:'Railway / SSC Exams',p:'₹20K–₹70K/mo',c:'Any degree',d:'SSC CGL, CHSL, RRB NTPC — lakhs of govt jobs. Any stream graduates.'},
+          {t:'Agricultural Officer TNPSC',p:'₹35K–₹80K/mo',c:'BSc Agriculture TNAU',d:'Dedicated Agriculture dept officer. Very strong career for agri graduates.'}],
+   emp:['UPSC — Union Public Service Commission','TNPSC — Tamil Nadu Public Service Commission','IBPS / RBI / SBI','SSC / Railway Recruitment Board','TN Govt Departments — Agriculture, Revenue, Police, Education']},
+  {id:'it',l:'💻 IT & Software',col:'linear-gradient(135deg,#7c3aed,#6d28d9)',
+   desc:'BSc CS, BCA, and even BA/BCom graduates with coding skills enter the IT industry. Chennai is India\'s 2nd biggest IT hub. Zoho & Freshworks are world-class Chennai product companies.',
+   roles:[{t:'Software Developer',p:'₹3–8 LPA',c:'BSc CS / BCA / any stream with coding',d:'Build apps, websites, APIs. Python, Java, JavaScript roles.'},
+          {t:'Data Analyst',p:'₹4–10 LPA',c:'BSc Maths / Stats / BCA / BCom',d:'Data analysis, dashboards, Excel, Python, SQL, Power BI.'},
+          {t:'UI/UX Designer',p:'₹4–15 LPA',c:'B.Des / BSc Visual Comm / self-taught',d:'App and website design. Huge demand from all tech companies.'},
+          {t:'Digital Marketing / SEO',p:'₹3–8 LPA',c:'Any degree + digital skills',d:'Social media, content marketing, SEO — BA/BCom graduates do well here.'},
+          {t:'IT Support / System Admin',p:'₹2.5–6 LPA',c:'BCA / BSc IT / Diploma CSE',d:'Network management, helpdesk, cloud administration.'}],
+   emp:['TCS, Infosys, Wipro — bulk hiring from any degree','Zoho, Freshworks — Chennai product companies','Cognizant, Capgemini, HCL','Startups (if you can code)','Banks IT division']},
+  {id:'biz',l:'💼 Business & Finance',col:'linear-gradient(135deg,#d97706,#b45309)',
+   desc:'BCom, BBA, CA, CMA, CS graduates in banking, corporate finance, accounting and management. Tamil Nadu has strong banking, NBFC and manufacturing sector.',
+   roles:[{t:'Chartered Accountant (CA)',p:'₹8–25 LPA starting',c:'BCom + CA ICAI',d:"India's most respected finance qualification. Audit, tax, advisory. Pursue alongside BCom."},
+          {t:'Banking Officer / PO',p:'₹5–12 LPA',c:'Any UG degree',d:'IBPS/SBI/RBI PO exams. Competitive but large recruitment.'},
+          {t:'Finance Manager / Analyst',p:'₹5–15 LPA',c:'BCom/BBA/CA/MBA',d:'Corporate finance, investment analysis, FP&A.'},
+          {t:'HR Executive / Manager',p:'₹4–12 LPA',c:'BBA / MBA HR',d:'Recruitment, performance management, employee relations.'},
+          {t:'Company Secretary',p:'₹4–15 LPA',c:'CS ICSI qualification',d:'Board meetings, regulatory filings, compliance. Under-explored in TN.'}],
+   emp:['Big 4 Audit firms KPMG Deloitte EY PwC','SBI HDFC ICICI Axis Bank','Manufacturing & FMCG companies','Consulting firms','CA firms across TN']},
+  {id:'healthcare',l:'🏥 Healthcare & Life Sciences',col:'linear-gradient(135deg,#16a34a,#15803d)',
+   desc:'Non-MBBS healthcare careers — pharmacy, nutrition, psychology, biotech. Strong demand as India\'s healthcare sector expands. Drug Inspector (govt) is a well-paying career.',
+   roles:[{t:'Pharmacist / Drug Inspector',p:'₹3–8 LPA; Drug Inspector ₹6–12 LPA',c:'B.Pharm',d:'Hospital pharmacy, retail pharmacy or Govt Drug Control Dept.'},
+          {t:'Clinical Nutritionist / Dietitian',p:'₹3–8 LPA',c:'BSc Nutrition & Dietetics',d:'Hospitals, fitness centres, FMCG companies, FSSAI govt body.'},
+          {t:'Lab Research / Biotech',p:'₹3–7 LPA; higher with PG',c:'BSc Biotech / Microbiology',d:'QC analyst, research associate, pharmaceutical industry.'},
+          {t:'Psychologist / Counsellor',p:'₹3–8 LPA (PG for clinical)',c:'BA/BSc Psychology',d:'Corporate HR, school counselling, clinical psychology after RCI registration.'}],
+   emp:['Apollo Fortis AIIMS hospitals','Sun Pharma Cipla Biocon','FSSAI Govt food safety body','CSIR ICMR research labs','Fitness & wellness industry']},
+  {id:'creative',l:'🎨 Creative & Design',col:'linear-gradient(135deg,#e11d48,#be123c)',
+   desc:'Architecture, fashion, animation, media and performing arts. Growing strongly with OTT boom, real estate expansion and India\'s creative economy.',
+   roles:[{t:'Architect / Urban Planner',p:'₹3.5–12 LPA',c:'B.Arch 5yr',d:'Buildings, infrastructure, urban design, heritage conservation. Govt PWD CMDA.'},
+          {t:'Fashion Designer / Merchandiser',p:'₹3–10 LPA',c:'B.Des Fashion NIFT',d:'Fashion brands, Tirupur textile exports, film costumes, retail.'},
+          {t:'Animator / VFX Artist',p:'₹3–12 LPA',c:'B.Des Animation BSc Visual Comm',d:'OTT VFX, gaming, ad agencies, Tamil film industry.'},
+          {t:'Journalist / Content Creator',p:'₹2.5–8 LPA',c:'BA Mass Comm any degree',d:'Digital media, OTT content, YouTube, corporate communications.'}],
+   emp:['Kollywood Tamil film industry','OTT platforms Netflix Sony Zee5','Architecture firms','Fashion industry Tirupur network','Real estate developers','Ad agencies digital media']},
+  {id:'agri',l:'🌾 Agriculture & Rural',col:'linear-gradient(135deg,#0d9488,#0891b2)',
+   desc:'Agriculture, fisheries, forestry and food science careers. TN has a massive agri economy. TNPSC Agricultural Officer recruitment is stable and well-respected.',
+   roles:[{t:'Agricultural Officer TNPSC',p:'₹35K–₹80K/mo',c:'BSc Agriculture TNAU',d:'Block/District Govt officer. Stable career with govt benefits.'},
+          {t:'NABARD / FCI / ICAR Officer',p:'₹35K–₹80K/mo',c:'BSc Agriculture any graduate',d:'National Bank for Agriculture, Food Corporation, ICAR research.'},
+          {t:'Forest Officer IFoS via UPSC',p:'₹56K–₹2.5L/mo',c:'BSc Forestry or any degree',d:'Indian Forest Service — UPSC exam. Conservation, national parks.'},
+          {t:'Fisheries Officer',p:'₹30K–₹70K/mo',c:'BSc Fisheries TNFU',d:'TN Fisheries Dept, MPEDA, coastal area management.'}],
+   emp:['TN Agriculture / Horticulture Dept','NABARD','FCI Food Corporation India','TNAU research farms','Agri-input companies Bayer Syngenta','ICAR research institutes']},
+  {id:'hospitality',l:'🏨 Hospitality & Tourism',col:'linear-gradient(135deg,#0c4a6e,#0369a1)',
+   desc:'Hospitality, travel and tourism is one of India\'s fastest growing sectors. Gulf countries hire Tamil Nadu graduates in large numbers with tax-free salaries.',
+   roles:[{t:'Hotel Manager / F&B Manager',p:'₹3–10 LPA India; ₹8–20 LPA Gulf',c:'BHM',d:'5-star hotel operations. Taj, Hyatt, Marriott, ITC.'},
+          {t:'Chef / Executive Chef',p:'₹3–12 LPA',c:'BHM BSc Catering Tech',d:'Indian and international cuisine. Fine dining to catering.'},
+          {t:'Tour Manager / Travel Consultant',p:'₹2.5–6 LPA',c:'BA Tourism',d:'Inbound outbound tours, corporate travel management.'},
+          {t:'Airline Ground Staff',p:'₹3–7 LPA',c:'Any degree preferably hospitality',d:'IndiGo Air India ground crew, airport operations.'}],
+   emp:['Taj Hotels ITC Hyatt Marriott','Cruise lines (Royal Caribbean MSC)','Airlines IndiGo Air India','Thomas Cook SOTC','Govt Tourism Corporations','Gulf hospitality companies']},
+];
+
+const stabs=document.getElementById('sectorTabs');
+const spans=document.getElementById('sectorPanels');
+if(stabs&&spans){
+  sectors.forEach((s,i)=>{
+    const tb=document.createElement('button');tb.className='stab'+(i===0?' active':'');tb.textContent=s.l;
+    tb.onclick=()=>{document.querySelectorAll('.stab').forEach(x=>x.classList.remove('active'));tb.classList.add('active');document.querySelectorAll('.span').forEach(x=>x.classList.remove('active'));document.getElementById('sp-'+s.id).classList.add('active');};
+    stabs.appendChild(tb);
+    const p=document.createElement('div');p.className='span'+(i===0?' active':'');p.id='sp-'+s.id;
+    p.innerHTML=`<div class="shero" style="background:${s.col}"><h3>${s.l}</h3><p>${s.desc}</p></div>
+      <div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);margin-bottom:12px">Key Job Roles</div>
+      <div class="rg">${s.roles.map(r=>`<div class="rc2"><div class="rt">${r.t}</div><span class="rpkg">💰 ${r.p}</span> <span class="rco">📚 ${r.c}</span><div class="rdesc">${r.d}</div></div>`).join('')}</div>
+      <div class="ebox"><h4>Top Employers & Recruiting Bodies</h4>${s.emp.map(e=>`<span class="ec">${e}</span>`).join('')}</div>`;
+    spans.appendChild(p);
+  });
+}
+
+// ── ADMISSION GUIDE ─────────────────────────────────────────────────────────
+const admCards=[
+  {icon:'🎭',title:'Arts / Science / Commerce — TNGASA',col:'#16a34a',how:'Apply at tngasa.in. Fill application, upload documents, select up to 5 college + course preferences. Fee: just ₹2.',dates:'Registration opened May 7, 2026. Merit list expected May 30, 2026.',elig:'Class 12 from any recognised board. Min 50–60% for top Govt colleges.',src:'tngasa.in — official portal. Verify dates at tngasa.in.'},
+  {icon:'⚖️',title:'Law — BA LLB / BBA LLB',col:'#dc2626',how:'CLAT for NLU seats (clat.ac.in). TNLCET for TN law colleges via TNDALU (tndalu.ac.in).',dates:'CLAT 2026 expected May. TNLCET after 12th results June–July.',elig:'Any 12th stream. Min 45% OC / 40% SC-ST. Age limit: below 22 yrs (OC), 25 (SC/ST).',src:'clat.ac.in · tndalu.ac.in'},
+  {icon:'🌾',title:'Agriculture — TNAU Entrance',col:'#0d9488',how:'Apply at tnauentrance.net for TNAU and affiliated agri colleges. Separate entrance exam.',dates:'TNAU entrance exam May–June after 12th results.',elig:'Science PCB/PCM. Min 50–60%. Separate from TNGASA.',src:'tnauentrance.net · tnau.ac.in'},
+  {icon:'🎨',title:'Architecture — NATA / JEE Paper 2',col:'#e11d48',how:'NATA (nata.in) for private Arch colleges. JEE Paper 2 for NIT/central colleges.',dates:'NATA: Multiple sessions Jan–May. JEE Paper 2: May.',elig:'PCM with Maths compulsory. Min 50%. No Maths = ineligible for B.Arch.',src:'nata.in · jeemain.nta.nic.in'},
+  {icon:'👗',title:'Design / Fashion — NID / UCEED / NIFT',col:'#7c3aed',how:'NID DAT (admissions.nid.edu). UCEED for IIT Design. NIFT Entrance for fashion design (nift.ac.in).',dates:'NID / UCEED: January–February. NIFT: October–January application, February exam.',elig:'Any 12th stream. Portfolio + written test for most.',src:'admissions.nid.edu · uceed.iitb.ac.in · nift.ac.in'},
+  {icon:'🏨',title:'Hotel Management — NCHMCT JEE',col:'#0369a1',how:'NCHMCT JEE (nchmct.org) for NHM Institutes. Merit for TN catering colleges.',dates:'NCHMCT JEE: January–March application. Exam April.',elig:'Any 12th stream. Min 50%.',src:'nchmct.org'},
+  {icon:'🔧',title:'Polytechnic Diploma',col:'#374151',how:'TNEA Polytechnic Counselling at tndte.gov.in. After 10th or 12th.',dates:'After SSLC 10th results. June/July.',elig:'10th pass with min 50%. After 12th also eligible.',src:'tndte.gov.in · tneaonline.org lateral entry'},
+  {icon:'📚',title:'B.Ed — Teaching',col:'#0891b2',how:'TNGASA-B.Ed portal via tngasa.in. Entrance test by TN Govt.',dates:'B.Ed applications after UG results. July–August.',elig:'Any UG degree. Min 50% aggregate.',src:'tngasa.in B.Ed section'},
+];
+const acEl=document.getElementById('admissionCards');
+if(acEl){
+  admCards.forEach(a=>{
+    acEl.innerHTML+=`<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);overflow:hidden;box-shadow:var(--sh)">
+      <div style="background:${a.col};padding:12px 16px;color:#fff;display:flex;align-items:center;gap:9px">
+        <span style="font-size:21px">${a.icon}</span><span style="font-family:var(--fh);font-size:13.5px;font-weight:800">${a.title}</span>
+      </div>
+      <div style="padding:13px 16px">
+        <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:3px">How to Apply</div>
+        <div style="font-size:12.5px;color:var(--g700);margin-bottom:7px;line-height:1.6">${a.how}</div>
+        <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:3px">Expected Dates 2026</div>
+        <div style="font-size:12px;color:var(--b700);margin-bottom:7px;font-weight:600">📅 ${a.dates}</div>
+        <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:3px">Eligibility</div>
+        <div style="font-size:12px;color:var(--g600);margin-bottom:7px">${a.elig}</div>
+        <div style="font-size:10.5px;color:var(--g400);font-style:italic">📎 ${a.src}</div>
+      </div></div>`;
+  });
+}
+
+const eligData=[
+  {s:'BA / BCom / BSc Govt Arts College',g:'Arts, Commerce, Science (any)',m:'50–60% top Govt; 45% general',e:'No entrance — pure merit TNGASA',p:'tngasa.in'},
+  {s:'BCA Computer Applications',g:'Any stream with Maths',m:'50–60%',e:'Merit TNGASA / college direct',p:'tngasa.in / college'},
+  {s:'B.Pharm Pharmacy',g:'Science PCB mandatory',m:'50–55%',e:'TN Pharmacy Merit Counselling',p:'College counselling'},
+  {s:'BA LLB / BBA LLB Law 5yr',g:'Any 12th stream',m:'45% OC; 40% SC/ST. Age < 22',e:'CLAT / TNLCET mandatory',p:'clat.ac.in · tndalu.ac.in'},
+  {s:'BSc Agriculture TNAU',g:'Science PCB or PCM+Bio',m:'50–60%',e:'TNAU Entrance Exam separate',p:'tnauentrance.net'},
+  {s:'BSc Fisheries TNFU',g:'Science PCB',m:'50%',e:'TNFU Entrance separate',p:'tnfu.ac.in'},
+  {s:'B.Arch Architecture',g:'Science PCM. Maths mandatory.',m:'50%. No Maths = INELIGIBLE.',e:'NATA mandatory + JEE Paper 2',p:'nata.in · jeemain.nta.nic.in'},
+  {s:'BHM Hotel Management',g:'Any 12th stream',m:'50%',e:'NCHMCT JEE / merit',p:'nchmct.org · tngasa.in'},
+  {s:'BA Mass Comm Journalism',g:'Any 12th stream',m:'50%',e:'Merit / CUET / college entrance',p:'College / tngasa.in'},
+  {s:'Polytechnic Diploma',g:'Any stream (also after 10th)',m:'50% in 10th',e:'TNEA Polytechnic Counselling',p:'tndte.gov.in'},
+  {s:'B.Ed Teaching',g:'Any UG degree holder',m:'50% in UG',e:'TNGASA-B.Ed entrance test',p:'tngasa.in B.Ed'},
+];
+const etEl=document.getElementById('eligTable');
+if(etEl){
+  eligData.forEach((r,i)=>{
+    etEl.innerHTML+=`<tr style="background:${i%2?'var(--b20)':'var(--white)'}">
+      <td style="padding:9px 12px;font-weight:700;color:var(--b900)">${r.s}</td>
+      <td style="padding:9px 12px;font-size:12px;color:var(--g700)">${r.g}</td>
+      <td style="padding:9px 12px;font-size:12px;font-weight:600;color:var(--amber)">${r.m}</td>
+      <td style="padding:9px 12px;font-size:12px;color:var(--g600)">${r.e}</td>
+      <td style="padding:9px 12px;font-size:12px;font-weight:600;color:var(--b600)">${r.p}</td>
+    </tr>`;
+  });
+}
+
+</script>
+
+<script>
+
+// ── QUOTAS ──────────────────────────────────────────────────────────────────
+const comData=[
+  {cat:'OC (Open Competition)',pct:'31%',who:'All TN native candidates not in any reserved category.',doc:'No community certificate needed.'},
+  {cat:'BC (Backward Class)',pct:'26.5%',who:'Candidates in TN BC approved community list.',doc:'BC Community Certificate from Tahsildar.'},
+  {cat:'BCM (BC Muslim)',pct:'3.5%',who:'Muslim candidates from BC communities in TN BCM list.',doc:'BCM Community Certificate from Tahsildar.'},
+  {cat:'MBC & DNC',pct:'20%',who:'Most Backward Class and Denotified Communities.',doc:'MBC/DNC Certificate from Tahsildar.'},
+  {cat:'SC / SCA (Arunthathiyar)',pct:'15%',who:'SC communities. SCA (Arunthathiyar) has own sub-allocation.',doc:'SC/SCA Certificate from Tahsildar. No income limit.'},
+  {cat:'ST (Scheduled Tribe)',pct:'~1%',who:'Scheduled Tribe communities in TN list.',doc:'ST Certificate from Tahsildar. No income limit.'},
+];
+const cBody=document.getElementById('comBody');
+if(cBody){comData.forEach((r,i)=>{cBody.innerHTML+=`<tr style="background:${i%2?'var(--b20)':'var(--white)'}"><td style="padding:10px 12px;font-weight:700;color:var(--b900)">${r.cat}</td><td style="text-align:center;font-weight:800;color:var(--b700)">${r.pct}</td><td style="padding:10px 12px;font-size:12px;color:var(--g600)">${r.who}</td><td style="padding:10px 12px;font-size:12px;color:var(--g500)">${r.doc}</td></tr>`;});}
+
+const sqData=[
+  {ico:'🏫',title:'7.5% Govt School Quota — Applies to ALL TNGASA Streams',col:'#16a34a',who:'Students who studied Classes 6–12 in TN Govt/Aided/Corporation/Panchayat schools. CBSE/ICSE students NOT eligible. Applies to BA, BCom, BSc, BCA — not just Engineering & Medical!',seats:'7.5% of all category seats in TNGASA Govt & Aided colleges. Full tuition + hostel + dev fee waiver.',docs:'Study certificates for ALL years Class 6 to 12 from govt school. Even one year in private school = disqualified.',caut:'Strictly verified. Apply at tngasa.in — declare during registration. Missing declaration = OC treatment.',src:'TN Govt G.O. 167/2021. Verify at tngasa.in.'},
+  {ico:'⚔️',title:'Ex-Serviceman / Defence Ward Quota',col:'#dc2626',who:'Sons and daughters of Ex-Servicemen (Army, Navy, Air Force) or serving defence personnel. TN domicile required.',seats:'Horizontal reservation within each category. Declare during TNGASA registration.',docs:'Discharge / Service Certificate from Record Office. ESM cert from Zila Sainik Board.',caut:'Must declare during application. Applies to TNGASA arts & science admissions.',src:'DCE TN. Verify at tngasa.in.'},
+  {ico:'🏅',title:'Sports Persons Quota',col:'#7c3aed',who:'Students who represented India or TN at national/state level sports from recognised sports bodies.',seats:'Reserved seats within state quota for eligible achievers.',docs:'Sports achievement certificates from State Sports Authority or National Federation.',caut:'Only SAI-recognised sports. District level NOT sufficient. Strictly verified.',src:'DCE TN. Verify at tngasa.in.'},
+  {ico:'♿',title:'Differently Abled Persons (DAP)',col:'#0891b2',who:'Candidates with benchmark disabilities (40%+ disability). TN domicile required.',seats:'Separate reservation per DCE TN norms in each category.',docs:'Disability Certificate from Govt Medical Board.',caut:'Must meet eligibility guidelines. Some courses may have specific physical requirements.',src:'DCE TN / UGC norms. Verify at tngasa.in.'},
+];
+const sqEl=document.getElementById('sqDiv');
+if(sqEl){sqData.forEach(q=>{sqEl.innerHTML+=`<div class="qc"><div class="qhead" style="background:${q.col}"><span style="font-size:21px">${q.ico}</span><span style="font-family:var(--fh);font-size:13.5px;font-weight:800">${q.title}</span></div><div class="qbody"><div class="qlbl">Who Qualifies</div><div style="font-size:12.5px;color:var(--g700);line-height:1.65">${q.who}</div><div class="qlbl">Seats Available</div><div style="font-size:12px;color:var(--g600)">${q.seats}</div><div class="qlbl">Documents Needed</div><div style="font-size:12px;color:var(--g600)">${q.docs}</div><div style="background:var(--rlt);border:1px solid #fca5a5;border-radius:var(--r);padding:7px 11px;font-size:11.5px;color:#991b1b;margin-top:8px;line-height:1.55">⚠️ ${q.caut}</div><div style="font-size:10.5px;color:var(--g400);font-style:italic;margin-top:5px">📎 ${q.src}</div></div></div>`;});}
+
+const osData=[
+  {ico:'📋',t:'CBSE / ICSE Students studying in TN',elig:'If you studied 12th in TN school (any board), eligible for TNGASA state quota. Community reservation applies if community is in TN list.',how:'Apply at tngasa.in. Marks may be normalised to TN Board equivalent. Documents same as TN Board students.',caut:'Studied outside TN entirely = treated as OC; not eligible for community reservation in TN Govt colleges.',col:'var(--b600)'},
+  {ico:'🗺️',t:'Students from Other States (Non-TN)',elig:'Limited access. Only Deemed universities (SRM, VIT, Amrita, Karunya) and some private colleges accept non-TN students directly.',how:'Apply to Deemed universities or private colleges directly. Not eligible for TNGASA Govt/Aided colleges.',caut:'TNGASA Govt & Aided colleges are primarily for TN domicile candidates. No community reservation benefits.',col:'var(--amber)'},
+  {ico:'⚖️',t:'CLAT Law — Open to All India',elig:'Any student from any state/board can apply for NLU seats via CLAT. TN has Tamil Nadu National Law School via TNLCET.',how:'Register at clat.ac.in. National competition — rank-based allotment.',caut:'Highly competitive. TNLCET for TN-specific law colleges — check eligibility rules.',col:'var(--red)'},
+  {ico:'🌾',t:'Agriculture — TNAU',elig:'TNAU primarily for TN students. Limited NRI/management quota in private agri colleges for others.',how:'TNAU entrance exam. Private agricultural colleges may accept non-TN via management quota.',caut:'TNAU entrance primarily for TN students. Check tnauentrance.net for current rules.',col:'var(--green)'},
+];
+const osEl=document.getElementById('osDiv');
+if(osEl){osData.forEach(o=>{osEl.innerHTML+=`<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:16px;box-shadow:var(--sh);border-top:3px solid ${o.col}"><div style="display:flex;align-items:center;gap:8px;margin-bottom:8px"><span style="font-size:20px">${o.ico}</span><span style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900)">${o.t}</span></div><div class="qlbl">Eligibility</div><div style="font-size:12.5px;color:var(--g700);margin-bottom:6px;line-height:1.6">${o.elig}</div><div class="qlbl">How to Apply</div><div style="font-size:12px;color:var(--g600);margin-bottom:6px">${o.how}</div><div style="background:var(--rlt);border:1px solid #fca5a5;border-radius:var(--r);padding:7px 11px;font-size:11.5px;color:#991b1b;line-height:1.55">⚠️ ${o.caut}</div></div>`;});}
+
+// ── TIMELINE ─────────────────────────────────────────────────────────────────
+const tlEvents=[
+  {d:'April–May 2026',t:'12th Board Results',info:'TN Board HSC results declared 1st week of May. CBSE/ICSE results before this. Calculate eligibility for each stream.',ic:'📊',hot:false},
+  {d:'May 7, 2026',t:'TNGASA Registration OPENS',info:'Official TNGASA portal opened for UG arts & science college applications. Application fee ₹2 only. Fill details, upload documents, select up to 5 college + course preferences.',ic:'📝',hot:true},
+  {d:'May 7–27, 2026',t:'TNGASA Application Window',info:'Online application — personal details, 12th marks, community, college preferences. Upload community cert, 10th & 12th marksheets, photo, signature.',ic:'⏳',hot:false},
+  {d:'~May 30, 2026',t:'TNGASA Merit List Published',info:'Rank list published at tngasa.in and individual college websites. Check rank and eligibility status.',ic:'📋',hot:true},
+  {d:'June 2026',t:'College Counselling & Allotment',info:'Based on rank, subject combination and preferences, seats allotted. Report to allotted college within deadline (usually 3–5 days).',ic:'🏛️',hot:true},
+  {d:'May–June 2026',t:'CLAT 2026 (Law)',info:'CLAT registration December–March. Exam May. NLU seat allotment through CLAT counselling. TNLCET after 12th results.',ic:'⚖️',hot:false},
+  {d:'May–June 2026',t:'TNAU Agriculture Entrance',info:'Tamil Nadu Agricultural University entrance exam for BSc Agriculture, Horticulture, Fisheries. Apply at tnauentrance.net.',ic:'🌾',hot:false},
+  {d:'Jan–May 2026',t:'NATA (Architecture)',info:'NATA conducted in multiple sessions. Must register at nata.in. Mandatory for B.Arch private college admissions.',ic:'🏗️',hot:false},
+  {d:'January 2026',t:'NIFT / NID / UCEED Design',info:'NIFT January–February. NID DAT January–February. UCEED (IIT Design) January. Apply well in advance.',ic:'🎨',hot:false},
+  {d:'July–Aug 2026',t:'B.Ed Admissions',info:'TNGASA-B.Ed entrance test and admissions after UG results. Teaching qualification for graduates.',ic:'📚',hot:false},
+  {d:'Aug–Sept 2026',t:'Academic Year Begins',info:'All streams complete admissions by August. Academic year begins August–September 2026.',ic:'✅',hot:true},
+];
+const tlEl=document.getElementById('timeline');
+if(tlEl){
+  let s='';
+  tlEvents.forEach(e=>{
+    s+=`<div class="tl-item"><div class="tl-dot" style="background:${e.hot?'var(--b600)':'var(--g300)'}"></div>
+      <div style="background:var(--white);border:1px solid ${e.hot?'var(--b200)':'var(--b100)'};border-radius:var(--r);padding:11px 14px">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:3px">
+          <span style="font-size:15px">${e.ic}</span>
+          <span style="font-family:var(--fh);font-size:13px;font-weight:800;color:var(--b900)">${e.t}</span>
+          <span style="font-size:10px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--b100);color:var(--b700);margin-left:auto;white-space:nowrap">${e.d}</span>
+        </div>
+        <div style="font-size:12.5px;color:var(--g500);line-height:1.65;padding-left:22px">${e.info}</div>
+      </div></div>`;
+  });
+  tlEl.innerHTML=s;
+}
+
+const psData=[
+  {n:'01',t:'Check Eligibility for Target Course',d:'Confirm 12th marks, stream and community vs minimum requirements. Check tngasa.in info booklet for Govt colleges.',col:'var(--b600)'},
+  {n:'02',t:'Get Documents Ready NOW',d:'Community cert takes 2–4 weeks from Tahsildar. Apply immediately — before results. Also get nativity cert, photo, Aadhar.',col:'var(--red)'},
+  {n:'03',t:'Register on Respective Portal',d:'TNGASA for Govt colleges (₹2). CLAT for Law (₹4000). TNAU for Agriculture. NATA for Architecture. NIFT for Fashion Design.',col:'var(--teal)'},
+  {n:'04',t:'Upload Documents Online',d:'Scan marksheets, community cert, photo (50–100 KB JPG), signature. Double check before submitting.',col:'var(--green)'},
+  {n:'05',t:'Fill College Preferences',d:'TNGASA allows 5 choices. Research previous year cutoffs. Include dream + safe + backup options.',col:'var(--amber)'},
+  {n:'06',t:'Pay Application Fee',d:'TNGASA: ₹2 (UPI/net banking). CLAT: ~₹4000. NATA: ~₹2000. Keep payment receipt screenshot.',col:'var(--purple)'},
+  {n:'07',t:'Check Merit List / Rank',d:'TNGASA rank list at tngasa.in and college websites. Download and save rank card immediately.',col:'var(--b700)'},
+  {n:'08',t:'Report to College on Time',d:'Visit college within 3–5 days of allotment. Carry ALL originals + 3 sets photocopies. Pay fees. Get ID card.',col:'var(--green)'},
+];
+const psEl=document.getElementById('processSteps');
+if(psEl){psData.forEach(s=>{psEl.innerHTML+=`<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:14px;border-left:3px solid ${s.col}"><div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><span style="font-family:var(--fh);font-size:20px;font-weight:900;color:${s.col};opacity:.35">${s.n}</span><span style="font-family:var(--fh);font-size:13px;font-weight:800;color:var(--b900)">${s.t}</span></div><div style="font-size:12px;color:var(--g500);line-height:1.65">${s.d}</div></div>`;});}
+
+const portalData=[
+  {s:'BA / BCom / BSc / BCA / BBA (Govt Arts & Science)',p:'tngasa.in',d:'May 7–27, 2026 UG. Merit list May 30.',f:'₹2'},
+  {s:'BA LLB / BBA LLB (Law — 5yr)',p:'clat.ac.in (NLUs) · tndalu.ac.in (TN)',d:'CLAT Dec–May. TNLCET after 12th results.',f:'₹4,000 OC; ₹3,500 SC/ST'},
+  {s:'BSc Agriculture (TNAU)',p:'tnauentrance.net',d:'May–June after 12th results',f:'₹500–₹1,000 approx'},
+  {s:'BSc Fisheries (TNFU)',p:'tnfu.ac.in',d:'June approx after 12th',f:'₹500 approx'},
+  {s:'B.Arch Architecture',p:'nata.in · jeemain.nta.nic.in',d:'NATA: Jan–May multiple sessions. JEE May.',f:'NATA ₹2,000; JEE ₹650–₹1,300'},
+  {s:'B.Des Fashion (NIFT)',p:'nift.ac.in',d:'Oct–Jan application. Feb exam.',f:'₹2,000 Gen; ₹1,000 SC/ST'},
+  {s:'BHM Hotel Management (NCHM)',p:'nchmct.org',d:'Jan–March application. April exam.',f:'₹1,000–₹1,500'},
+  {s:'Polytechnic Diploma',p:'tndte.gov.in',d:'After SSLC 10th results. June/July.',f:'₹500 approx'},
+  {s:'B.Ed Teaching',p:'tngasa.in B.Ed section',d:'After UG results. July–August.',f:'₹500–₹1,000 approx'},
+  {s:'ITI Trade Courses',p:'tnschools.gov.in',d:'June–July after 10th results.',f:'FREE Govt ITI'},
+];
+const ptEl=document.getElementById('portalTable');
+if(ptEl){portalData.forEach((r,i)=>{ptEl.innerHTML+=`<tr style="background:${i%2?'var(--b20)':'var(--white)'}"><td style="padding:9px 12px;font-weight:700;color:var(--b900)">${r.s}</td><td style="padding:9px 12px;font-size:12px;font-weight:600;color:var(--b600)">${r.p}</td><td style="padding:9px 12px;font-size:12px;color:var(--b700);font-weight:600">${r.d}</td><td style="padding:9px 12px;font-size:12px;font-weight:700;color:var(--gdk)">${r.f}</td></tr>`;});}
+
+</script>
+<script>
+
+
+// ── DOCUMENTS ────────────────────────────────────────────────────────────────
+const docsData={
+  reg:{title:'📝 TNGASA Registration Documents',sub:'Upload scanned copies at tngasa.in. Carry originals for Help Line Centre verification.',
+    items:[
+      {d:'Class 10 Marksheet',n:'For DOB proof. Scanned copy + original for HLC.',c:'Scan + 2 copies',m:true},
+      {d:'Class 12 Marksheet',n:'Official board marksheet. Determines admission eligibility.',c:'Scan + 3 copies',m:true},
+      {d:'Community Certificate',n:'From Tahsildar. Takes 2–4 weeks. Must be before last date.',c:'Scan + 3 copies',m:false},
+      {d:'Nativity Certificate',n:'TN domicile proof. From Tahsildar.',c:'Scan + 2 copies',m:false},
+      {d:'Passport Size Photo',n:'Recent, white background, 50–100 KB JPG.',c:'15+ prints + scan',m:true},
+      {d:'Signature Scan',n:'Sign on white paper, scan as JPG (10–40 KB).',c:'Digital file',m:true},
+      {d:'Aadhar Card',n:'For identity verification.',c:'Scan + 2 copies',m:true},
+      {d:'7.5% Govt School Study Certs',n:'ALL years Class 6 to 12. If claiming this quota.',c:'Scan all + 3 sets originals',m:false},
+      {d:'Ex-Serviceman Certificate',n:'From Zila Sainik Board. If claiming ESM quota.',c:'Scan + 2 copies',m:false},
+      {d:'Sports Certificate',n:'From State Sports body. If claiming sports quota.',c:'Scan + 2 copies',m:false},
+      {d:'Disability Certificate',n:'From Govt Medical Board. If claiming PwD quota.',c:'Scan + 2 copies',m:false},
+    ]},
+  join:{title:'🏛️ College Joining Documents',sub:'Carry originals + 3 sets of photocopies when reporting to allotted college.',
+    items:[
+      {d:'TNGASA Allotment Order / Admission Letter',n:'Downloaded from tngasa.in or college portal. Printed copy required.',c:'Printout + 2 copies',m:true},
+      {d:'Class 10 Marksheet & Certificate',n:'Original board certificate.',c:'Original + 3 copies',m:true},
+      {d:'Class 12 Marksheet',n:'Original board marksheet.',c:'Original + 3 copies',m:true},
+      {d:'Transfer Certificate (TC)',n:'From school. Original submitted permanently to college.',c:'Original (college keeps)',m:true},
+      {d:'Community Certificate',n:'Fresh cert (within 6 months) may be required by some colleges.',c:'Original + 3 copies',m:false},
+      {d:'Aadhar Card',n:'For hostel and scholarship applications.',c:'Original + 3 copies',m:true},
+      {d:'Conduct Certificate',n:'Character certificate from school Principal.',c:'Original + 2 copies',m:true},
+      {d:'Passport Photos',n:'10–15 photos for ID card, library, hostel, records.',c:'10–15 photos',m:true},
+      {d:'Anti-Ragging Undertaking',n:'Signed by student + parent. Mandatory per Supreme Court.',c:'As required by college',m:true},
+      {d:'Income Certificate',n:'For scholarship and fee waiver applications.',c:'Original + 2 copies',m:false},
+      {d:'First Graduate Certificate',n:'If first in family to attend college. From Tahsildar.',c:'Original + 1 copy',m:false},
+    ]},
+};
+function showDocTab(s,btn){
+  document.querySelectorAll('#docTabs button').forEach(b=>{b.style.background='var(--white)';b.style.borderColor='var(--b200)';b.style.color='var(--g600)';});
+  btn.style.background='var(--b600)';btn.style.borderColor='var(--b600)';btn.style.color='#fff';
+  const data=s==='all'?{title:'📦 All Documents',sub:'Complete list across all stages.',items:[...docsData.reg.items,...docsData.join.items.filter(i=>!docsData.reg.items.find(r=>r.d===i.d))]}:docsData[s];
+  const el=document.getElementById('docContent');if(!el)return;
+  let h=`<div style="background:var(--b50);border:1px solid var(--b100);border-radius:var(--rl);padding:12px 16px;margin-bottom:13px"><div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);margin-bottom:3px">${data.title}</div><div style="font-size:12.5px;color:var(--g500)">${data.sub}</div></div>`;
+  h+=`<div style="overflow-x:auto;border-radius:var(--rl);box-shadow:var(--sh);border:1px solid var(--b100)"><table class="col-tbl" style="min-width:500px"><thead><tr><th>Document</th><th>Details</th><th style="text-align:center">Copies</th><th style="text-align:center">Type</th></tr></thead><tbody>`;
+  data.items.forEach((item,i)=>{h+=`<tr style="background:${i%2?'var(--b20)':'var(--white)'}"><td style="padding:9px 12px;font-weight:700;color:var(--b900)">${item.d}</td><td style="padding:9px 12px;font-size:12px;color:var(--g500);line-height:1.5">${item.n}</td><td style="text-align:center;padding:9px 8px;font-size:11.5px;color:var(--g600)">${item.c}</td><td style="text-align:center;padding:9px 8px"><span style="font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;background:${item.m?'var(--rlt)':'var(--b50)'};color:${item.m?'var(--red)':'var(--g400)'}">${item.m?'MANDATORY':'Optional'}</span></td></tr>`;});
+  h+='</tbody></table></div>';
+  el.innerHTML=h;
+}
+const fd=document.querySelector('#docTabs button');if(fd)showDocTab('reg',fd);
+
+// ── HOSTEL & FEES ─────────────────────────────────────────────────────────────
+const ratData=[
+  {n:'Presidency College Chennai',t:'Govt',o:4.8,h:3.9,a:5.0,p:4.5,hf:'~₹8K–₹20K/yr',mf:'₹2K–₹3K/mo'},
+  {n:'Loyola College Chennai',t:'Aided',o:4.9,h:4.5,a:5.0,p:4.7,hf:'~₹60K–₹90K/yr',mf:'₹3K–₹4K/mo'},
+  {n:'Madras Christian College',t:'Aided',o:4.9,h:4.4,a:4.9,p:4.6,hf:'~₹50K–₹80K/yr',mf:'₹3K–₹4K/mo'},
+  {n:'PSG Arts & Science Coimbatore',t:'Aided',o:4.6,h:4.4,a:4.7,p:4.5,hf:'~₹80K–₹1L/yr',mf:'₹3.5K–₹5K/mo'},
+  {n:'Bishop Heber College Trichy',t:'Aided',o:4.5,h:4.2,a:4.6,p:4.4,hf:'~₹20K–₹35K/yr',mf:'₹2K–₹3K/mo'},
+  {n:'American College Madurai',t:'Aided',o:4.5,h:4.2,a:4.6,p:4.3,hf:'~₹30K–₹60K/yr',mf:'₹2.5K–₹3.5K/mo'},
+  {n:'Typical Govt Autonomous College',t:'Govt',o:4.2,h:3.8,a:4.4,p:4.0,hf:'~₹8K–₹18K/yr',mf:'₹1.5K–₹2.5K/mo'},
+  {n:'TNAU Coimbatore',t:'Govt',o:4.6,h:4.0,a:4.8,p:4.3,hf:'~₹15K–₹30K/yr',mf:'₹2K–₹3K/mo'},
+];
+const st2=(n)=>{const f=Math.floor(n);return '★'.repeat(f)+(n%1>=.5?'½':'')+'☆'.repeat(5-f-(n%1>=.5?1:0));};
+const sc=(n)=>n>=4.5?'#16a34a':n>=3.5?'#d97706':'#dc2626';
+const rBody=document.getElementById('ratBody');
+if(rBody){ratData.forEach((r,i)=>{rBody.innerHTML+=`<tr style="background:${i%2?'var(--b20)':'var(--white)'}"><td style="padding:9px 12px"><div style="font-weight:700;font-size:13px;color:var(--b900)">${r.n}</div><div style="font-size:10px;color:${r.t==='Govt'?'var(--green)':'var(--b600)'};font-weight:700">${r.t}</div></td><td style="text-align:center"><span style="font-size:12px;font-weight:800;color:${sc(r.o)}">${r.o}</span><div style="font-size:9px">${st2(r.o)}</div></td><td style="text-align:center"><span style="font-size:12px;font-weight:700;color:${sc(r.h)}">${r.h}</span><div style="font-size:9px">${st2(r.h)}</div></td><td style="text-align:center"><span style="font-size:12px;font-weight:700;color:${sc(r.a)}">${r.a}</span><div style="font-size:9px">${st2(r.a)}</div></td><td style="text-align:center"><span style="font-size:12px;font-weight:700;color:${sc(r.p)}">${r.p}</span><div style="font-size:9px">${st2(r.p)}</div></td><td style="padding:9px 12px;font-weight:700;color:var(--gdk);font-size:12px">${r.hf}</td><td style="padding:9px 12px;color:var(--g600);font-size:12px">${r.mf}</td></tr>`;});}
+
+const feeData=[
+  {t:'Govt Arts & Science College (TNGASA)',tu:'₹2K–₹8K/yr',h:'₹8K–₹20K/yr',m:'₹1.5K–₹2.5K/mo',o:'₹2K–₹5K/yr',tot:'~₹20K–₹45K total 3 yrs',bg:'#dcfce7',tc:'#14532d'},
+  {t:'Govt Aided Autonomous College',tu:'₹10K–₹25K/yr',h:'₹20K–₹60K/yr',m:'₹2K–₹3.5K/mo',o:'₹3K–₹8K/yr',tot:'~₹50K–₹1.5L total',bg:'#dcfce7',tc:'#14532d'},
+  {t:'TNAU Agriculture (Govt)',tu:'₹15K–₹40K/yr',h:'₹15K–₹30K/yr',m:'₹2K–₹3K/mo',o:'₹5K–₹10K/yr',tot:'~₹1.5L–₹3L total 4 yrs',bg:'#dcfce7',tc:'#14532d'},
+  {t:'Autonomous Private (Govt Quota)',tu:'₹25K–₹60K/yr',h:'₹35K–₹75K/yr',m:'₹2.5K–₹4K/mo',o:'₹5K–₹12K/yr',tot:'~₹1.5L–₹3.5L total',bg:'var(--b50)',tc:'var(--b800)'},
+  {t:'Autonomous Private (Management)',tu:'₹40K–₹90K/yr',h:'₹40K–₹90K/yr',m:'₹3K–₹5K/mo',o:'₹8K–₹20K/yr',tot:'~₹2.5L–₹5L total',bg:'var(--alt)',tc:'var(--adk)'},
+  {t:'Law College (Aided / Autonomous)',tu:'₹15K–₹50K/yr',h:'₹20K–₹50K/yr',m:'₹2K–₹3.5K/mo',o:'₹5K–₹10K/yr',tot:'~₹2L–₹4L total 5 yrs',bg:'var(--b50)',tc:'var(--b800)'},
+  {t:'Hotel Mgmt College (NCHM / Private)',tu:'₹1.5L–₹2L/yr',h:'₹60K–₹1L/yr',m:'₹4K–₹6K/mo',o:'₹15K–₹30K/yr',tot:'~₹8L–₹12L total',bg:'var(--alt)',tc:'var(--adk)'},
+  {t:'7.5% Govt School Quota',tu:'FREE (full waiver)',h:'Free/subsidised',m:'₹1.5K–₹2.5K/mo',o:'Minimal',tot:'Near FREE 3 yrs',bg:'#dcfce7',tc:'#14532d'},
+];
+const fBody=document.getElementById('feeBody');
+if(fBody){feeData.forEach(r=>{fBody.innerHTML+=`<tr><td style="padding:9px 12px;font-weight:700;color:${r.tc};background:${r.bg}">${r.t}</td><td style="text-align:center;padding:9px 8px;font-weight:700;color:var(--b700)">${r.tu}</td><td style="text-align:center;padding:9px 8px;color:var(--g600)">${r.h}</td><td style="text-align:center;padding:9px 8px;color:var(--g600)">${r.m}</td><td style="text-align:center;padding:9px 8px;color:var(--g500);font-size:12px">${r.o}</td><td style="text-align:center;padding:9px 8px;font-weight:800;color:var(--b900)">${r.tot}</td></tr>`;});}
+
+const hostelT=[
+  {t:'Govt College Hostel',ic:'🏛️',col:'var(--green)',p:['Very low cost ₹8K–₹20K/yr','On-campus safe environment','Subsidised mess ₹1.5K–₹2.5K/mo','Warden supervised'],c:['Older infrastructure sometimes','Basic amenities','Shared 3–4 per room','Limited WiFi improving']},
+  {t:'Aided / Autonomous College Hostel',ic:'🏢',col:'var(--purple)',p:['Better infrastructure','2-sharing rooms mostly','Good mess quality','WiFi available'],c:['₹40K–₹90K/yr fee','Mess often mandatory','Caution deposit ₹5K–₹15K']},
+  {t:'TNAU / Specialist Hostel',ic:'🌾',col:'var(--teal)',p:['On-campus close to labs/fields','Good academic environment','Subsidised mess','Safe environment'],c:['₹15K–₹30K/yr','Strict hostel rules','Application process required']},
+];
+const hcEl=document.getElementById('hostelCards');
+if(hcEl){hostelT.forEach(h=>{hcEl.innerHTML+=`<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);overflow:hidden;box-shadow:var(--sh)"><div style="background:${h.col};padding:12px 16px;color:#fff;display:flex;align-items:center;gap:9px"><span style="font-size:21px">${h.ic}</span><span style="font-family:var(--fh);font-size:13.5px;font-weight:800">${h.t}</span></div><div style="padding:13px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px"><div><div style="font-size:10px;font-weight:700;color:var(--green);text-transform:uppercase;margin-bottom:4px">Pros</div>${h.p.map(x=>`<div style="font-size:11.5px;color:var(--g600);padding:2px 0;display:flex;gap:5px"><span style="color:var(--green)">✓</span>${x}</div>`).join('')}</div><div><div style="font-size:10px;font-weight:700;color:var(--red);text-transform:uppercase;margin-bottom:4px">Cons</div>${h.c.map(x=>`<div style="font-size:11.5px;color:var(--g600);padding:2px 0;display:flex;gap:5px"><span style="color:var(--red)">✗</span>${x}</div>`).join('')}</div></div></div>`;});}
+
+const hidden=[
+  {c:'Caution Deposit',r:'₹2K–₹15K',n:'Refundable on leaving. Keep receipt.'},
+  {c:'Library Fee / Deposit',r:'₹500–₹2K',n:'Book deposit and library membership.'},
+  {c:'Exam Fee (per semester)',r:'₹500–₹2K',n:'Separate from tuition. 6 semesters for 3-yr degree.'},
+  {c:'Lab Fee (Science / Computer courses)',r:'₹1K–₹5K/yr',n:'For science, computer and practical-based courses.'},
+  {c:'Activity / College Union Fee',r:'₹500–₹2K/yr',n:'Cultural events, sports, annual day, magazine.'},
+  {c:'Internet / WiFi',r:'₹1K–₹4K/yr',n:'Sometimes charged separately from hostel fee.'},
+  {c:'Uniform / Dress Code',r:'₹1K–₹3K',n:'Lab coat for science. Formal wear for hotel management.'},
+  {c:'Placement Fee (final year)',r:'₹500–₹3K',n:'Placement cell registration in final year.'},
+];
+const hidEl=document.getElementById('hidChg');
+if(hidEl){hidden.forEach(h=>{hidEl.innerHTML+=`<div style="background:var(--white);border:1px solid #fcd34d;border-radius:var(--r);padding:9px 12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span style="font-size:12px;font-weight:700;color:var(--g800)">${h.c}</span><span style="font-size:11px;font-weight:700;color:var(--amber);background:var(--alt);padding:1px 7px;border-radius:99px;white-space:nowrap">${h.r}</span></div><div style="font-size:11.5px;color:var(--g500)">${h.n}</div></div>`;});}
+
+const schols=[
+  {c:'7.5% Govt School Quota',cov:'FULL tuition + hostel + dev fee waiver for 3–5 years in Govt colleges. Applies to ALL TNGASA admissions (BA, BCom, BSc, BCA).',how:'Automatic if allotted under 7.5% quota. No separate application.'},
+  {c:'BC/MBC Post-Matric Scholarship',cov:'Significant tuition support for BC/MBC candidates with family income < ₹2.5L/yr.',how:'Apply at bcwelfare.tn.gov.in after admission. Submit income certificate.'},
+  {c:'SC/ST Post-Matric Scholarship',cov:'Full fee support for SC/ST students including hostel.',how:'Apply at tnscbcscholarship.in after admission.'},
+  {c:'National Scholarship Portal (NSP)',cov:'Central govt schemes ₹5K–₹25K/yr for eligible students across categories.',how:'scholarships.gov.in — apply August–October every year.'},
+  {c:'First Graduate Scholarship',cov:'₹5K–₹20K/yr for first in family to attend college.',how:'scholarships.gov.in. Declare during TNGASA registration.'},
+  {c:'Merit Scholarship from College',cov:'Top scorers and first-year academic toppers get merit scholarships.',how:'Automatically identified by college based on academic performance.'},
+];
+const scEl=document.getElementById('scholCards');
+if(scEl){schols.forEach(s=>{scEl.innerHTML+=`<div style="background:var(--white);border:1px solid #86efac;border-radius:var(--r);padding:12px 14px"><div style="font-family:var(--fh);font-size:12.5px;font-weight:800;color:var(--gdk);margin-bottom:3px">${s.c}</div><div style="font-size:11.5px;color:var(--g600);margin-bottom:4px">💰 ${s.cov}</div><div style="font-size:11px;color:var(--teal);font-weight:600">👉 ${s.how}</div></div>`;});}
+
+// ── ABROAD ────────────────────────────────────────────────────────────────────
+const abroadData=[
+  {flag:'🇺🇸',n:'USA / Canada',col:'#1a3a6e',best:['BCA/BSc CS (software)','BCom/CA (finance)','Psychology MSc','Nutrition'],route:'MS degree + H-1B USA / Express Entry Canada',sal:'₹20–60 LPA equiv',tip:'MS Computer Science, Data Science or Business Analytics from US/Canada is the most popular path. Software engineers and data scientists in huge demand.'},
+  {flag:'🇬🇧',n:'United Kingdom',col:'#1e3a5f',best:['Law (LLM)','Mass Communication','BSc Science','BCom/MBA'],route:'UK Student Visa + 2yr Graduate Route work permit',sal:'₹15–35 LPA equiv',tip:'UK offers 2-year post-study work visa. Law, journalism and business graduates have strong pathways. NHS hires nutrition and healthcare professionals.'},
+  {flag:'🇦🇪',n:'UAE / Gulf Countries',col:'#0d6e4b',best:['Hotel Management','BCom/BBA Finance','Architecture','Mass Communication'],route:'Employment Visa — company sponsored',sal:'₹8–20 LPA tax-free',tip:'Hospitality, finance, media and construction professionals in high demand. Tax-free salary makes net income much higher. Strong Tamil Nadu Gulf diaspora.'},
+  {flag:'🇦🇺',n:'Australia',col:'#1e4a8c',best:['Social Work BSW','Nutrition','BSc Science','B.Ed Education'],route:'Skilled Migration / Student Visa + PR pathway',sal:'₹15–35 LPA equiv',tip:'Australia skilled migration has points system. Social workers, nutritionists and educators are in shortage occupations. TN graduates do well.'},
+  {flag:'🇸🇬',n:'Singapore',col:'#0f766e',best:['BCA/BSc CS IT','BCom Finance','Hotel Mgmt','BSc Biotech'],route:'Employment Pass — company sponsored',sal:'₹12–28 LPA equiv',tip:"Asia's finance and tech hub. Strong demand for IT, finance and hospitality professionals."},
+  {flag:'🇳🇿',n:'New Zealand',col:'#374151',best:['BSW Social Work','Agriculture','Nutrition','Hotel Mgmt'],route:'Skilled Migrant Category / Student visa',sal:'₹12–25 LPA equiv',tip:'NZ has shortages in social work, agriculture, healthcare and hospitality. Good pathway for TN graduates exploring migration.'},
+];
+const agEl=document.getElementById('abroadGrid');
+if(agEl){abroadData.forEach(c=>{agEl.innerHTML+=`<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);overflow:hidden;box-shadow:var(--sh)"><div style="background:${c.col};padding:16px 18px;color:#fff"><div style="font-size:32px;margin-bottom:7px">${c.flag}</div><div style="font-family:var(--fh);font-size:15px;font-weight:800">${c.n}</div><div style="font-size:12px;color:rgba(255,255,255,.65);margin-top:3px">💰 ${c.sal}</div></div><div style="padding:14px 18px"><div style="font-size:10px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:5px">Best For</div><div style="display:flex;flex-wrap:wrap;gap:3px;margin-bottom:9px">${c.best.map(x=>`<span style="font-size:11px;font-weight:600;background:var(--b50);border:1px solid var(--b100);color:var(--b700);padding:2px 7px;border-radius:99px">${x}</span>`).join('')}</div><div style="font-size:10px;font-weight:700;text-transform:uppercase;color:var(--g400);margin-bottom:4px">Route</div><div style="font-size:12px;color:var(--g600);margin-bottom:9px">${c.route}</div><div style="background:var(--b50);border-radius:var(--r);padding:8px 12px;font-size:11.5px;color:var(--b800);line-height:1.6;border-left:2px solid var(--b400)">💡 ${c.tip}</div></div></div>`;});}
+
+const abroadRows=[
+  {s:'BA / BCom / BSc (Any Arts/Science)',co:'USA UK Canada Australia',r:'MS in relevant field 1–2 yr',sal:'₹10–35 LPA equiv',pg:'Usually PG needed'},
+  {s:'BCom / BBA Finance',co:'USA UK Canada Singapore',r:'MBA / MS Finance / CPA after UG',sal:'₹15–40 LPA equiv',pg:'MBA recommended'},
+  {s:'CA / CMA Chartered Accountant',co:'UK Australia UAE Singapore',r:'ICAEW UK / CPA Australia recognition',sal:'₹20–50 LPA equiv',pg:'CA qualification recognised'},
+  {s:'BA LLB / Law',co:'UK USA Canada Australia',r:'LLM Masters in Law abroad',sal:'₹15–40 LPA equiv',pg:'LLM strongly recommended'},
+  {s:'BSc Agriculture TNAU',co:'Australia New Zealand Canada',r:'MS Agriculture / Farm Management',sal:'₹12–30 LPA equiv',pg:'PG helps for migration'},
+  {s:'BHM / Hotel Management',co:'UAE UK Australia Singapore',r:'Work visa — hospitality professionals',sal:'₹8–25 LPA tax-free Gulf',pg:'Direct entry possible with BHM'},
+  {s:'BA Mass Comm Journalism',co:'USA UK Canada Australia',r:'MA Journalism / Media Studies',sal:'₹10–25 LPA equiv',pg:'PG from top J-schools helps'},
+  {s:'B.Des Animation / Visual Comm',co:'USA Canada UK Singapore',r:'MFA Design / direct animation studios',sal:'₹15–40 LPA equiv',pg:'Portfolio + PG or direct industry'},
+  {s:'Social Work BSW',co:'Australia New Zealand Canada UK',r:'Skilled migration social worker shortage',sal:'₹12–25 LPA equiv',pg:'MSW recommended'},
+];
+const atEl=document.getElementById('abroadTableBody');
+if(atEl){abroadRows.forEach((r,i)=>{atEl.innerHTML+=`<tr style="background:${i%2?'var(--b20)':'var(--white)'}"><td style="padding:9px 12px;font-weight:700;color:var(--b900)">${r.s}</td><td style="padding:9px 12px;font-size:12px">${r.co.split(' ').filter(x=>x.trim()).map(x=>`<span style="display:inline-block;background:var(--b50);border-radius:99px;padding:1px 7px;font-size:11px;margin:1px;font-weight:600;color:var(--b700)">${x}</span>`).join('')}</td><td style="padding:9px 12px;font-size:12px;color:var(--g600)">${r.r}</td><td style="padding:9px 12px;font-weight:700;color:var(--gdk)">${r.sal}</td><td style="padding:9px 12px;font-size:12px;color:var(--g500)">${r.pg}</td></tr>`;});}
+
+// ── PARENT CARDS ──────────────────────────────────────────────────────────────
+const pData=[
+  {ic:'🎭',t:'Arts Degree Leads to IAS / IPS',tx:"BA History, Political Science or Economics is one of the best UPSC Civil Services foundations. Many top IAS officers are arts graduates. Don't underestimate a BA degree — it can lead to the highest govt positions."},
+  {ic:'💼',t:'CA After BCom — Best Finance Career',tx:'Chartered Accountancy is India\'s most respected finance qualification. Starting salary ₹8–25 LPA. Hard exam (10-15% pass rate) but worth it. Pursue alongside BCom — it takes 4–6 years total.'},
+  {ic:'⚖️',t:'Law — 5 Years, Lifelong Profession',tx:'BA LLB or BBA LLB = 5 years to a profession for life. Advocate, corporate lawyer, or TNPSC judicial service. Tamil Nadu has 42 law colleges under TNDALU.'},
+  {ic:'🌾',t:'Agriculture — TNAU + Strong Govt Jobs',tx:'BSc Agriculture from TNAU → TNPSC Agricultural Officer. Stable govt career. NABARD, FCI, ICAR also recruit agri graduates. Tamil Nadu agri economy is massive.'},
+  {ic:'🔧',t:'Polytechnic is a Smart Choice',tx:'Govt Polytechnic Diploma costs under ₹20K/yr (nearly free). After diploma, lateral entry to 2nd year BE/BTech = full engineering degree. Many successful engineers started with a polytechnic diploma.'},
+  {ic:'📊',t:'TNGASA Application Fee is Just ₹2',tx:'Govt Arts & Science college application (TNGASA) fee is ₹2. Govt tuition is ₹2K–₹8K per year. 7.5% Govt School Quota = full fee waiver. Best quality education at minimal cost.'},
+  {ic:'🏨',t:'Hotel Management Opens Global Doors',tx:'BHM graduates work in Taj, Marriott, Hyatt, cruise ships and airlines. Gulf countries (UAE, Saudi, Qatar) hire Tamil Nadu hospitality graduates in large numbers with tax-free salaries.'},
+  {ic:'🎓',t:'7.5% Quota Applies to ALL TNGASA Streams',tx:'7.5% Govt School Quota with full fee waiver applies to BA, BCom, BCA, BSc too — not just Engineering and Medical. If your child studied in a govt school Class 6-12, claim this benefit in ALL TNGASA admissions.'},
+];
+const pcEl=document.getElementById('pCards');
+if(pcEl){pData.forEach(p=>{pcEl.innerHTML+=`<div style="background:var(--white);border:1px solid var(--b100);border-radius:var(--rl);padding:18px;box-shadow:var(--sh)"><span style="font-size:26px;display:block;margin-bottom:8px">${p.ic}</span><div style="font-family:var(--fh);font-size:13.5px;font-weight:800;color:var(--b900);margin-bottom:6px">${p.t}</div><div style="font-size:12.5px;color:var(--g600);line-height:1.75">${p.tx}</div></div>`;});}
+
+// ── UTILITIES ─────────────────────────────────────────────────────────────────
+function copyMsg(id,btn){
+  const text=document.getElementById(id).textContent;
+  navigator.clipboard.writeText(text).then(()=>{btn.textContent='✅ Copied!';setTimeout(()=>btn.textContent='📋 Copy',2500);}).catch(()=>{const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);btn.textContent='✅ Copied!';setTimeout(()=>btn.textContent='📋 Copy',2500);});
+}
+function showSec(id,btn){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('active'));
+  document.getElementById('sec-'+id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
